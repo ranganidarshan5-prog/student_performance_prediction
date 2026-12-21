@@ -1,0 +1,1201 @@
+student_id,age,class_grade,subject_stream,study_hours_per_day,attendance_percentage,previous_exam_score,assignment_completion_percentage,class_participation_score_1_to_10,revision_days_per_week,sleep_hours_per_day,extracurricular_hours_per_week,internet_access,extra_tuition,final_score,performance_level,result
+STU0001,17,12,Commerce,4.1,81.2,91.3,51,8,5,6.7,5.6,No,No,76.5,Good,Pass
+STU0002,15,10,Commerce,1.9,70.4,82.5,74,7,4,6.8,1.4,No,Yes,54.6,Average,Pass
+STU0003,16,12,General,0.2,75.3,50.1,64,2,6,8.3,0.0,No,No,40.3,Needs Improvement,Pass
+STU0004,17,11,Arts,0.6,97.2,77.9,99,9,7,6.6,2.0,Yes,No,60.0,Average,Pass
+STU0005,15,9,Science,4.6,84.2,79.4,34,10,3,7.8,1.1,Yes,Yes,62.8,Average,Pass
+STU0006,18,12,Science,2.3,70.9,70.7,38,5,5,7.5,7.2,No,No,63.6,Average,Pass
+STU0007,17,12,Arts,1.9,85.4,83.0,54,4,4,5.8,3.5,Yes,Yes,57.7,Average,Pass
+STU0008,18,12,Commerce,4.9,80.4,68.8,62,6,7,7.7,5.4,Yes,No,65.7,Good,Pass
+STU0009,14,9,Science,4.4,100.0,69.0,93,9,2,5.8,2.9,No,Yes,72.8,Good,Pass
+STU0010,16,10,Commerce,2.8,85.1,67.8,65,5,1,7.8,3.1,Yes,No,44.0,Needs Improvement,Pass
+STU0011,14,10,General,2.4,77.8,35.7,61,1,3,6.7,3.4,Yes,Yes,45.4,Needs Improvement,Pass
+STU0012,16,12,General,2.6,97.6,64.8,41,1,4,7.2,5.7,Yes,Yes,46.8,Needs Improvement,Pass
+STU0013,16,11,Commerce,3.1,61.7,56.0,60,9,7,5.9,4.1,Yes,No,55.2,Average,Pass
+STU0014,17,12,Commerce,4.8,83.0,48.2,67,8,6,7.3,1.4,No,No,56.3,Average,Pass
+STU0015,16,10,Science,3.3,100.0,87.5,71,8,0,8.1,6.7,Yes,Yes,62.9,Average,Pass
+STU0016,14,10,Commerce,3.7,80.7,73.6,73,2,4,6.4,2.9,Yes,No,61.5,Average,Pass
+STU0017,17,11,Science,4.3,62.9,65.6,60,2,1,6.6,2.6,Yes,No,54.9,Average,Pass
+STU0018,13,9,Commerce,1.3,77.6,57.5,41,4,2,7.7,0.0,No,No,44.2,Needs Improvement,Pass
+STU0019,17,12,Arts,3.7,98.0,70.4,40,3,7,7.7,4.8,No,Yes,64.6,Average,Pass
+STU0020,17,11,Science,2.4,86.1,80.9,40,4,7,4.8,3.7,Yes,No,53.0,Average,Pass
+STU0021,17,12,Science,0.2,72.8,53.6,73,6,1,9.2,3.7,Yes,No,52.2,Average,Pass
+STU0022,16,10,Science,0.2,74.5,65.9,90,3,1,7.7,2.7,Yes,Yes,49.0,Needs Improvement,Pass
+STU0023,18,12,General,1.5,75.8,79.0,92,2,5,7.9,2.3,Yes,No,55.5,Average,Pass
+STU0024,18,12,Arts,3.5,86.0,37.0,52,5,3,7.1,2.8,Yes,No,44.3,Needs Improvement,Pass
+STU0025,17,12,Science,2.9,96.7,65.1,35,8,3,5.3,4.4,Yes,Yes,56.7,Average,Pass
+STU0026,14,9,General,3.0,93.6,59.6,74,7,6,7.9,4.8,Yes,Yes,77.9,Good,Pass
+STU0027,14,10,Commerce,5.2,87.0,64.0,32,4,7,6.6,3.0,Yes,Yes,63.5,Average,Pass
+STU0028,14,9,Commerce,1.2,67.4,58.5,74,4,7,7.7,5.4,Yes,No,44.1,Needs Improvement,Pass
+STU0029,15,9,General,2.8,67.4,68.1,57,6,6,7.0,3.3,Yes,No,65.1,Good,Pass
+STU0030,16,11,Science,3.2,87.9,94.9,89,2,7,7.4,2.5,Yes,No,66.6,Good,Pass
+STU0031,16,11,Science,1.9,67.2,61.1,74,9,5,6.4,3.9,Yes,No,58.5,Average,Pass
+STU0032,16,12,Commerce,2.8,79.5,70.4,82,9,7,8.1,0.8,Yes,Yes,64.0,Average,Pass
+STU0033,15,10,Science,0.8,85.3,95.9,58,1,4,6.0,4.0,Yes,Yes,68.1,Good,Pass
+STU0034,14,10,Arts,4.6,69.5,57.7,89,10,0,9.4,0.4,No,Yes,57.7,Average,Pass
+STU0035,16,10,Science,1.9,70.7,93.2,67,1,6,9.4,1.4,Yes,Yes,74.5,Good,Pass
+STU0036,14,9,Science,5.3,81.0,66.1,74,5,7,8.8,0.0,No,Yes,60.7,Average,Pass
+STU0037,13,9,Science,2.8,87.5,92.7,55,7,2,8.5,3.1,Yes,No,63.4,Average,Pass
+STU0038,14,10,Commerce,4.1,93.7,77.3,61,4,3,7.1,6.7,Yes,Yes,74.7,Good,Pass
+STU0039,16,10,Science,2.7,88.7,70.6,89,3,4,8.4,3.3,Yes,Yes,63.9,Average,Pass
+STU0040,17,11,Science,2.8,82.8,65.0,57,1,5,7.1,4.8,Yes,Yes,73.0,Good,Pass
+STU0041,16,10,General,2.1,73.8,56.6,31,8,5,5.6,8.2,Yes,Yes,50.1,Average,Pass
+STU0042,16,12,Science,2.9,70.2,67.1,56,1,3,8.7,4.3,Yes,Yes,56.4,Average,Pass
+STU0043,15,11,Science,3.2,76.4,79.5,57,5,6,8.3,2.0,Yes,Yes,79.7,Good,Pass
+STU0044,14,10,Science,1.8,86.5,65.8,59,4,6,7.2,2.2,Yes,Yes,46.9,Needs Improvement,Pass
+STU0045,18,12,Science,2.6,85.7,61.3,35,10,7,6.0,3.5,Yes,No,47.3,Needs Improvement,Pass
+STU0046,18,12,Science,2.0,58.9,62.2,39,10,4,6.6,2.2,No,No,45.3,Needs Improvement,Pass
+STU0047,16,10,Arts,5.7,73.4,80.9,53,9,0,5.4,2.4,Yes,No,71.1,Good,Pass
+STU0048,14,10,Science,2.7,95.2,84.4,60,8,6,8.1,5.5,Yes,No,56.0,Average,Pass
+STU0049,15,11,General,4.7,82.9,56.0,32,6,0,5.6,5.6,No,No,55.0,Average,Pass
+STU0050,15,9,General,2.6,66.4,56.0,57,4,1,7.5,0.2,No,No,51.3,Average,Pass
+STU0051,15,9,Science,3.1,100.0,71.7,52,2,2,6.4,1.9,Yes,No,72.1,Good,Pass
+STU0052,15,9,Science,1.1,81.7,88.9,32,10,1,5.8,2.6,Yes,No,65.2,Good,Pass
+STU0053,16,12,Science,2.2,86.2,83.2,47,4,5,7.4,4.7,Yes,Yes,64.3,Average,Pass
+STU0054,15,11,Arts,3.1,86.4,47.2,49,5,3,6.9,5.8,Yes,Yes,62.7,Average,Pass
+STU0055,15,11,Science,4.8,78.0,62.0,40,2,1,8.0,8.9,Yes,Yes,58.8,Average,Pass
+STU0056,18,12,General,3.1,74.0,52.0,83,3,0,5.9,2.6,No,Yes,45.5,Needs Improvement,Pass
+STU0057,16,10,General,4.5,100.0,62.0,35,7,1,6.4,2.7,Yes,No,50.4,Average,Pass
+STU0058,16,11,General,3.6,93.0,90.1,71,5,5,4.8,4.7,Yes,Yes,64.3,Average,Pass
+STU0059,13,9,Commerce,4.8,91.0,44.7,77,6,6,5.0,2.1,Yes,No,60.1,Average,Pass
+STU0060,15,9,General,2.7,88.3,41.7,87,3,2,9.0,3.2,Yes,No,53.0,Average,Pass
+STU0061,15,11,Science,5.8,71.0,53.6,68,1,0,9.3,2.7,No,No,37.5,Needs Improvement,Pass
+STU0062,16,10,Commerce,2.2,96.1,70.3,68,9,4,7.3,0.0,Yes,Yes,63.3,Average,Pass
+STU0063,17,11,Science,1.8,72.7,75.3,84,5,6,6.4,3.7,Yes,No,59.7,Average,Pass
+STU0064,18,12,General,1.3,85.1,72.6,90,4,0,6.9,3.1,Yes,Yes,59.6,Average,Pass
+STU0065,17,11,Commerce,5.7,64.0,83.6,44,3,6,8.1,6.0,Yes,No,78.0,Good,Pass
+STU0066,16,11,General,3.8,59.6,39.6,86,7,1,6.7,3.5,Yes,No,51.8,Average,Pass
+STU0067,16,11,Science,2.4,85.5,83.8,62,6,2,7.4,1.0,Yes,No,54.7,Average,Pass
+STU0068,14,10,General,4.4,73.1,61.3,36,4,4,7.2,3.0,No,No,40.5,Needs Improvement,Pass
+STU0069,15,9,Commerce,3.7,60.1,77.0,73,10,0,6.6,0.0,No,No,64.4,Average,Pass
+STU0070,16,10,Commerce,5.3,87.9,46.1,99,10,2,6.7,1.1,Yes,No,57.7,Average,Pass
+STU0071,13,9,General,0.9,100.0,66.1,39,2,1,7.5,4.8,Yes,Yes,56.4,Average,Pass
+STU0072,16,10,Commerce,2.5,97.3,69.5,31,7,1,6.2,3.0,Yes,Yes,67.3,Good,Pass
+STU0073,16,12,Commerce,2.2,79.2,83.3,95,10,6,7.7,5.3,Yes,Yes,58.6,Average,Pass
+STU0074,15,10,Commerce,0.3,82.1,42.2,72,5,1,6.7,0.0,Yes,No,47.9,Needs Improvement,Pass
+STU0075,13,9,Science,4.1,91.8,66.5,45,1,0,7.3,3.0,Yes,No,63.9,Average,Pass
+STU0076,15,10,Science,2.5,94.3,49.7,86,2,1,8.6,2.5,No,No,58.0,Average,Pass
+STU0077,15,10,Science,3.7,78.2,73.6,57,7,0,7.0,5.4,Yes,No,42.5,Needs Improvement,Pass
+STU0078,16,11,Science,5.7,82.4,77.7,53,10,4,8.1,4.8,Yes,No,64.6,Average,Pass
+STU0079,17,11,General,2.4,85.3,85.3,50,2,7,5.4,4.8,No,Yes,50.0,Average,Pass
+STU0080,18,12,Commerce,2.3,88.1,58.0,72,6,1,6.7,6.6,Yes,Yes,58.3,Average,Pass
+STU0081,16,11,Science,2.9,80.5,79.9,39,5,5,7.2,2.8,No,No,61.5,Average,Pass
+STU0082,16,10,Commerce,4.0,80.7,86.4,55,3,2,9.1,6.2,No,No,40.4,Needs Improvement,Pass
+STU0083,17,12,Commerce,2.1,97.2,41.4,51,7,0,5.2,1.4,Yes,No,45.0,Needs Improvement,Pass
+STU0084,13,9,Arts,2.0,95.3,75.2,34,9,5,7.1,1.3,Yes,Yes,69.3,Good,Pass
+STU0085,13,9,General,4.1,87.3,80.4,84,3,1,8.7,5.0,Yes,No,64.7,Average,Pass
+STU0086,13,9,General,3.3,100.0,62.1,30,1,4,6.4,0.5,Yes,No,55.5,Average,Pass
+STU0087,17,11,Commerce,0.2,77.7,47.8,98,4,4,7.0,4.6,No,No,43.0,Needs Improvement,Pass
+STU0088,15,10,Science,1.3,99.9,80.1,36,4,4,7.5,3.7,Yes,Yes,50.8,Average,Pass
+STU0089,14,9,Commerce,4.7,88.0,48.0,55,8,1,7.4,5.6,Yes,No,56.5,Average,Pass
+STU0090,16,11,Commerce,3.3,100.0,63.3,36,6,2,8.8,3.4,Yes,No,58.6,Average,Pass
+STU0091,15,9,Commerce,1.8,68.9,65.4,56,1,5,7.6,3.6,Yes,No,55.5,Average,Pass
+STU0092,16,11,Arts,2.6,74.4,76.7,73,4,7,8.5,4.5,Yes,No,67.8,Good,Pass
+STU0093,14,10,Commerce,2.8,86.6,56.6,36,8,0,6.8,2.2,No,No,50.7,Average,Pass
+STU0094,14,10,Science,3.7,86.4,55.7,67,5,3,6.5,2.1,Yes,No,65.0,Good,Pass
+STU0095,15,10,Science,1.1,100.0,67.5,84,6,7,7.0,4.4,Yes,No,58.4,Average,Pass
+STU0096,16,11,Science,1.7,74.6,81.1,62,3,2,6.0,3.4,Yes,Yes,44.6,Needs Improvement,Pass
+STU0097,16,10,Science,3.1,92.0,98.0,37,4,3,7.7,2.7,Yes,Yes,70.0,Good,Pass
+STU0098,14,9,Science,2.7,94.8,43.4,79,2,7,6.8,3.3,Yes,Yes,57.0,Average,Pass
+STU0099,15,9,Arts,3.5,89.8,70.7,43,1,7,6.5,6.7,No,No,60.1,Average,Pass
+STU0100,17,12,Commerce,1.3,71.4,49.7,31,1,5,7.7,2.6,Yes,Yes,36.0,Needs Improvement,Pass
+STU0101,17,12,Science,3.2,97.5,81.3,61,7,5,6.1,2.6,Yes,Yes,81.3,Excellent,Pass
+STU0102,16,11,Commerce,4.2,95.5,51.9,49,2,4,8.0,0.1,Yes,No,62.1,Average,Pass
+STU0103,15,10,General,3.4,88.6,55.9,32,6,2,6.7,3.4,Yes,No,51.0,Average,Pass
+STU0104,18,12,Science,3.0,84.2,57.2,85,10,7,8.4,4.8,Yes,Yes,59.4,Average,Pass
+STU0105,16,12,General,2.7,84.5,64.9,72,7,0,6.8,5.2,No,Yes,63.0,Average,Pass
+STU0106,16,11,General,1.8,81.1,70.8,94,6,0,7.8,3.7,Yes,No,48.3,Needs Improvement,Pass
+STU0107,14,10,Commerce,2.7,89.0,73.3,64,2,4,7.4,5.4,Yes,Yes,76.3,Good,Pass
+STU0108,16,10,Arts,4.4,82.3,65.9,61,5,6,7.9,5.0,Yes,No,58.7,Average,Pass
+STU0109,15,9,Science,2.7,72.7,46.1,89,9,6,7.3,5.7,Yes,No,70.3,Good,Pass
+STU0110,17,12,General,1.7,70.5,76.9,35,4,5,5.5,5.5,Yes,Yes,52.7,Average,Pass
+STU0111,16,10,Commerce,2.2,73.7,65.2,55,9,3,8.2,6.6,Yes,No,68.2,Good,Pass
+STU0112,14,9,General,3.1,84.4,83.4,86,8,2,7.1,3.2,Yes,Yes,61.7,Average,Pass
+STU0113,14,10,Commerce,2.3,81.7,55.4,50,3,3,8.0,0.8,No,No,49.3,Needs Improvement,Pass
+STU0114,16,11,Science,3.4,84.4,42.0,92,2,2,7.9,4.8,Yes,Yes,59.1,Average,Pass
+STU0115,15,9,Science,3.5,87.5,65.5,50,1,3,6.4,5.1,Yes,Yes,60.4,Average,Pass
+STU0116,16,12,Arts,3.9,75.1,85.4,59,3,0,6.3,6.6,Yes,Yes,67.6,Good,Pass
+STU0117,16,12,Commerce,4.6,98.1,68.4,93,4,2,7.9,6.1,No,No,58.9,Average,Pass
+STU0118,15,11,Science,4.0,79.1,63.0,47,7,7,6.9,7.4,Yes,Yes,63.2,Average,Pass
+STU0119,16,10,Arts,1.6,77.2,52.9,98,6,5,8.1,4.7,No,Yes,64.4,Average,Pass
+STU0120,16,11,General,1.7,87.3,92.4,33,5,1,7.0,4.0,Yes,Yes,53.5,Average,Pass
+STU0121,17,11,Commerce,2.7,61.8,50.6,48,8,2,8.2,0.7,No,No,53.4,Average,Pass
+STU0122,17,11,Commerce,2.2,73.3,55.1,71,8,2,7.6,4.1,Yes,No,51.7,Average,Pass
+STU0123,14,9,Science,1.4,92.8,74.6,72,8,2,7.5,2.4,Yes,No,61.2,Average,Pass
+STU0124,16,10,General,2.2,62.9,38.2,94,9,5,6.8,3.9,Yes,No,53.0,Average,Pass
+STU0125,13,9,Science,2.2,94.3,85.1,98,4,7,7.4,3.6,Yes,No,62.1,Average,Pass
+STU0126,14,10,General,2.0,98.6,75.4,78,9,5,8.4,4.4,Yes,No,64.3,Average,Pass
+STU0127,15,10,Science,2.4,77.9,79.5,76,5,3,7.1,3.3,Yes,Yes,62.5,Average,Pass
+STU0128,14,9,Commerce,4.3,85.2,74.4,52,2,1,7.7,5.4,Yes,No,57.2,Average,Pass
+STU0129,13,9,Science,3.0,94.3,63.6,87,2,1,7.2,0.0,Yes,No,68.7,Good,Pass
+STU0130,15,11,Science,5.9,76.9,50.1,75,1,6,7.3,3.9,Yes,Yes,69.0,Good,Pass
+STU0131,13,9,General,3.0,91.5,63.9,31,10,5,8.9,5.9,Yes,No,63.5,Average,Pass
+STU0132,18,12,Commerce,2.4,74.6,51.4,89,2,4,8.4,7.2,No,Yes,45.5,Needs Improvement,Pass
+STU0133,17,11,Commerce,2.8,76.7,73.3,55,9,4,7.3,5.0,Yes,No,54.8,Average,Pass
+STU0134,16,10,General,3.1,73.2,78.1,63,8,6,7.4,6.9,Yes,No,78.7,Good,Pass
+STU0135,16,11,General,3.3,85.8,88.2,64,5,6,6.5,3.8,No,No,57.1,Average,Pass
+STU0136,14,9,General,5.4,94.7,71.6,88,10,0,7.0,3.5,Yes,Yes,71.5,Good,Pass
+STU0137,18,12,Science,1.7,80.0,79.9,49,10,3,7.5,4.6,Yes,No,62.8,Average,Pass
+STU0138,15,10,Commerce,3.9,68.0,61.5,57,10,0,8.1,3.5,Yes,No,55.2,Average,Pass
+STU0139,16,12,General,3.1,70.1,58.8,32,5,3,7.9,1.9,Yes,Yes,46.1,Needs Improvement,Pass
+STU0140,14,9,Science,0.8,86.3,73.1,54,3,5,6.1,2.5,Yes,No,47.5,Needs Improvement,Pass
+STU0141,16,10,Science,3.8,100.0,60.2,36,1,1,8.2,1.3,Yes,No,49.9,Needs Improvement,Pass
+STU0142,15,10,General,4.4,86.3,70.0,71,9,1,7.1,4.6,Yes,No,58.5,Average,Pass
+STU0143,18,12,Commerce,1.7,77.7,50.1,93,9,3,6.2,3.5,Yes,No,64.0,Average,Pass
+STU0144,17,11,Commerce,2.8,90.4,52.8,62,6,4,8.5,2.8,Yes,Yes,58.3,Average,Pass
+STU0145,14,10,General,0.6,79.4,75.5,94,1,5,8.7,2.4,Yes,Yes,54.0,Average,Pass
+STU0146,16,10,Arts,1.2,77.8,79.3,99,9,0,7.5,4.5,Yes,Yes,61.6,Average,Pass
+STU0147,15,10,Commerce,4.1,71.5,51.2,33,3,1,7.9,5.1,Yes,Yes,55.3,Average,Pass
+STU0148,16,11,Science,2.2,97.5,76.1,66,6,6,8.0,1.2,Yes,No,62.2,Average,Pass
+STU0149,14,10,Commerce,1.4,54.1,58.0,67,7,5,8.6,0.9,Yes,No,59.5,Average,Pass
+STU0150,14,9,Science,3.1,90.8,66.2,57,2,7,7.9,5.4,Yes,No,50.0,Average,Pass
+STU0151,16,12,General,2.1,76.9,87.3,88,1,6,5.9,0.7,No,No,68.4,Good,Pass
+STU0152,16,12,General,2.2,77.5,78.1,58,1,6,9.2,4.6,Yes,Yes,59.8,Average,Pass
+STU0153,15,9,Science,3.7,100.0,77.9,33,10,4,8.3,6.7,Yes,Yes,67.7,Good,Pass
+STU0154,15,11,Science,1.3,74.1,94.6,68,10,7,6.7,6.7,Yes,No,61.3,Average,Pass
+STU0155,14,9,General,1.7,74.5,55.4,44,5,3,6.2,5.0,Yes,No,38.4,Needs Improvement,Pass
+STU0156,15,11,Science,3.0,80.6,51.2,55,5,7,7.7,4.9,Yes,Yes,45.0,Needs Improvement,Pass
+STU0157,14,10,Commerce,4.0,86.6,55.2,65,5,3,6.9,8.0,Yes,No,50.5,Average,Pass
+STU0158,16,11,Commerce,4.3,77.1,62.2,81,4,3,7.5,0.0,Yes,No,64.8,Average,Pass
+STU0159,17,11,Arts,2.0,64.7,30.7,49,6,5,7.9,2.6,Yes,Yes,39.4,Needs Improvement,Pass
+STU0160,18,12,Science,4.0,72.5,62.9,57,4,3,6.6,5.2,Yes,No,43.9,Needs Improvement,Pass
+STU0161,14,9,Arts,1.8,96.1,57.8,34,7,1,6.1,2.8,Yes,No,43.7,Needs Improvement,Pass
+STU0162,17,12,Science,5.1,82.8,77.8,57,4,7,7.6,6.0,Yes,Yes,66.2,Good,Pass
+STU0163,16,10,Arts,1.4,87.0,71.3,71,7,3,6.7,3.4,Yes,No,54.7,Average,Pass
+STU0164,13,9,Science,4.5,79.1,57.0,73,10,7,7.3,3.8,Yes,No,65.2,Good,Pass
+STU0165,17,11,Commerce,2.0,74.7,74.8,50,3,3,5.9,3.0,Yes,No,60.6,Average,Pass
+STU0166,14,10,Commerce,5.3,100.0,76.8,34,1,7,6.9,2.5,Yes,No,75.5,Good,Pass
+STU0167,16,12,Science,3.5,79.9,54.5,70,6,4,7.9,2.4,No,No,71.0,Good,Pass
+STU0168,17,12,Science,1.5,77.1,58.6,76,2,6,7.8,4.0,Yes,Yes,42.1,Needs Improvement,Pass
+STU0169,14,10,Science,2.1,94.1,32.6,36,3,6,6.4,2.0,Yes,Yes,41.4,Needs Improvement,Pass
+STU0170,18,12,Science,3.8,74.1,49.6,65,8,1,6.0,5.4,Yes,Yes,59.8,Average,Pass
+STU0171,16,10,Science,4.1,75.5,54.9,36,5,6,7.2,4.8,No,Yes,52.2,Average,Pass
+STU0172,16,11,General,2.7,82.1,67.1,62,6,7,7.8,5.7,Yes,Yes,69.0,Good,Pass
+STU0173,16,10,Commerce,2.9,82.0,51.8,75,8,5,7.6,1.2,Yes,No,60.5,Average,Pass
+STU0174,18,12,General,3.7,84.9,58.3,81,2,7,6.7,0.1,Yes,Yes,73.8,Good,Pass
+STU0175,15,9,General,3.0,100.0,47.6,80,5,6,7.5,3.5,Yes,Yes,68.3,Good,Pass
+STU0176,15,9,Science,1.2,85.7,68.6,83,1,5,8.7,9.3,Yes,No,62.3,Average,Pass
+STU0177,15,10,Arts,1.8,55.8,72.4,47,5,3,7.4,6.0,Yes,Yes,49.3,Needs Improvement,Pass
+STU0178,16,12,General,3.1,85.6,72.0,90,3,6,5.6,2.4,Yes,No,61.4,Average,Pass
+STU0179,18,12,Arts,4.3,82.4,66.2,54,10,1,7.4,4.3,Yes,No,59.3,Average,Pass
+STU0180,16,11,Commerce,4.8,82.5,42.9,56,3,4,9.2,5.0,No,Yes,43.4,Needs Improvement,Pass
+STU0181,18,12,Commerce,3.8,84.7,56.7,85,3,6,5.9,0.8,Yes,Yes,72.3,Good,Pass
+STU0182,18,12,Science,3.2,81.7,59.9,53,1,7,7.2,6.2,No,No,58.7,Average,Pass
+STU0183,15,11,Commerce,3.7,81.4,60.0,35,2,2,7.0,3.2,No,Yes,48.5,Needs Improvement,Pass
+STU0184,15,10,General,2.0,88.7,67.1,80,3,0,7.3,3.3,No,No,61.1,Average,Pass
+STU0185,16,12,General,2.6,76.0,87.4,77,3,2,7.4,3.5,Yes,No,55.4,Average,Pass
+STU0186,15,11,Science,1.8,71.6,78.2,71,8,6,8.3,5.8,Yes,No,48.4,Needs Improvement,Pass
+STU0187,16,10,Arts,1.2,100.0,51.2,40,9,4,7.3,2.0,Yes,No,61.1,Average,Pass
+STU0188,15,9,Science,3.2,74.1,76.2,74,9,0,8.5,0.1,Yes,No,52.7,Average,Pass
+STU0189,17,11,General,3.0,83.1,75.6,44,10,0,7.1,4.1,Yes,Yes,59.2,Average,Pass
+STU0190,16,10,Science,3.7,65.5,53.9,69,9,2,6.8,0.0,Yes,No,58.1,Average,Pass
+STU0191,17,12,General,3.5,83.3,78.7,66,5,2,6.5,2.9,Yes,No,63.9,Average,Pass
+STU0192,15,10,General,3.1,71.7,63.6,84,4,1,5.4,5.9,Yes,Yes,60.8,Average,Pass
+STU0193,15,9,Science,3.5,77.1,44.9,99,7,3,7.5,4.7,Yes,Yes,62.4,Average,Pass
+STU0194,17,12,Science,2.7,93.5,72.8,43,4,3,9.3,5.6,Yes,Yes,64.0,Average,Pass
+STU0195,14,9,General,3.3,87.2,69.3,38,7,1,7.7,4.7,Yes,No,51.2,Average,Pass
+STU0196,13,9,Science,1.9,88.3,62.6,69,10,1,7.9,8.3,Yes,Yes,60.1,Average,Pass
+STU0197,17,11,Commerce,3.3,62.5,65.4,97,2,5,6.8,2.3,Yes,No,46.4,Needs Improvement,Pass
+STU0198,18,12,General,3.6,100.0,55.2,41,8,7,7.0,4.3,Yes,No,73.4,Good,Pass
+STU0199,15,9,Commerce,2.0,68.9,75.2,64,10,7,8.2,2.6,Yes,No,53.4,Average,Pass
+STU0200,15,10,Commerce,2.9,98.8,65.3,58,6,4,9.2,5.4,Yes,No,58.6,Average,Pass
+STU0201,16,12,Commerce,2.0,93.2,68.5,52,4,0,8.7,3.4,Yes,Yes,45.2,Needs Improvement,Pass
+STU0202,16,12,Science,2.1,88.4,71.4,77,3,7,8.0,6.9,Yes,No,55.0,Average,Pass
+STU0203,16,11,General,1.4,72.6,48.7,50,2,7,7.2,2.4,No,No,46.1,Needs Improvement,Pass
+STU0204,15,9,Science,4.4,83.7,52.6,65,4,2,7.4,6.3,No,Yes,50.7,Average,Pass
+STU0205,15,9,Science,4.1,76.8,32.9,90,8,3,6.4,4.7,Yes,No,62.5,Average,Pass
+STU0206,16,10,Science,3.5,82.3,74.5,56,6,0,5.8,3.4,Yes,No,58.9,Average,Pass
+STU0207,14,9,General,5.3,79.3,47.8,31,3,6,6.1,4.6,Yes,Yes,53.0,Average,Pass
+STU0208,17,11,Science,2.6,59.6,68.0,92,6,6,7.2,4.0,Yes,No,58.7,Average,Pass
+STU0209,15,9,General,6.6,94.3,71.6,49,9,0,6.9,4.2,Yes,Yes,78.3,Good,Pass
+STU0210,15,11,Arts,2.5,81.1,75.0,84,1,5,5.7,3.1,No,No,62.8,Average,Pass
+STU0211,17,11,General,3.1,76.7,47.9,84,1,3,7.2,2.1,Yes,No,42.4,Needs Improvement,Pass
+STU0212,15,11,General,2.3,75.8,65.0,67,10,4,6.9,2.8,Yes,No,54.3,Average,Pass
+STU0213,14,9,General,3.3,85.9,91.1,36,8,1,6.0,0.1,Yes,No,66.8,Good,Pass
+STU0214,18,12,General,3.8,72.2,91.7,97,6,6,6.8,5.2,No,Yes,72.6,Good,Pass
+STU0215,16,11,Science,2.7,57.2,80.8,78,10,3,6.9,1.0,Yes,No,54.7,Average,Pass
+STU0216,17,11,General,5.0,86.5,71.1,60,6,6,6.6,3.1,Yes,Yes,73.9,Good,Pass
+STU0217,13,9,Commerce,3.1,87.7,50.9,90,6,1,8.1,4.8,Yes,No,49.0,Needs Improvement,Pass
+STU0218,14,9,Commerce,3.1,79.8,76.8,85,3,4,5.3,5.2,Yes,Yes,70.9,Good,Pass
+STU0219,18,12,General,1.7,69.4,63.6,83,9,2,5.2,0.0,Yes,Yes,60.4,Average,Pass
+STU0220,15,10,General,3.3,83.0,74.4,41,8,7,7.2,3.3,No,Yes,55.4,Average,Pass
+STU0221,16,10,Arts,2.6,65.9,56.5,74,3,4,7.3,4.4,Yes,Yes,49.3,Needs Improvement,Pass
+STU0222,15,10,Commerce,2.0,70.7,63.4,50,8,5,7.6,3.6,Yes,Yes,53.2,Average,Pass
+STU0223,17,11,Commerce,1.8,73.7,68.5,35,8,0,6.7,6.2,Yes,Yes,52.8,Average,Pass
+STU0224,17,12,Commerce,6.1,91.3,69.7,54,1,5,6.3,1.9,Yes,No,63.1,Average,Pass
+STU0225,16,10,Science,2.5,78.0,73.4,37,2,0,7.2,0.0,No,No,40.5,Needs Improvement,Pass
+STU0226,16,12,Commerce,1.0,77.1,57.3,37,6,2,6.8,5.1,Yes,Yes,37.5,Needs Improvement,Pass
+STU0227,13,9,Science,1.9,100.0,45.9,81,7,1,8.8,2.4,Yes,No,58.2,Average,Pass
+STU0228,15,11,Science,2.7,85.9,90.4,65,7,0,6.9,0.0,Yes,No,65.3,Good,Pass
+STU0229,17,11,General,3.5,85.7,98.0,58,4,4,7.1,3.2,Yes,No,68.0,Good,Pass
+STU0230,13,9,Commerce,3.5,77.9,72.7,43,9,1,9.7,6.0,No,Yes,61.9,Average,Pass
+STU0231,13,9,General,3.6,75.4,46.1,84,5,4,7.0,1.0,Yes,No,50.9,Average,Pass
+STU0232,16,10,Arts,2.0,57.9,54.4,75,3,6,7.8,8.2,Yes,Yes,53.0,Average,Pass
+STU0233,17,12,Science,3.2,92.7,73.6,71,2,1,7.8,1.8,No,Yes,77.1,Good,Pass
+STU0234,15,11,Science,1.7,86.9,86.1,43,9,5,7.9,3.7,Yes,No,72.5,Good,Pass
+STU0235,16,12,Science,2.0,80.0,47.8,38,8,2,7.5,1.1,Yes,No,47.4,Needs Improvement,Pass
+STU0236,16,12,General,1.7,80.5,64.1,38,5,2,7.4,3.6,Yes,No,46.5,Needs Improvement,Pass
+STU0237,16,10,Science,1.3,90.1,68.9,31,3,4,7.3,3.2,Yes,Yes,31.8,At Risk,Fail
+STU0238,17,12,Commerce,4.1,64.9,79.0,98,1,5,6.6,0.5,Yes,No,71.2,Good,Pass
+STU0239,15,9,General,3.7,75.5,60.8,56,2,5,7.5,9.2,Yes,No,60.4,Average,Pass
+STU0240,13,9,General,4.0,69.5,42.5,76,2,1,9.2,2.5,Yes,Yes,47.7,Needs Improvement,Pass
+STU0241,17,12,Science,2.8,100.0,75.3,99,6,4,8.4,2.5,Yes,Yes,58.1,Average,Pass
+STU0242,16,12,Science,3.8,91.6,82.9,96,2,2,7.5,5.4,Yes,Yes,57.2,Average,Pass
+STU0243,15,10,Science,0.6,57.8,64.8,52,2,2,8.1,7.1,Yes,Yes,48.6,Needs Improvement,Pass
+STU0244,16,11,Science,3.9,65.3,72.1,64,3,7,6.3,5.8,Yes,Yes,60.7,Average,Pass
+STU0245,17,11,Science,3.0,80.5,58.9,62,7,0,6.9,1.1,Yes,Yes,60.8,Average,Pass
+STU0246,17,12,Commerce,3.6,76.8,53.3,32,5,3,8.1,3.9,Yes,No,53.1,Average,Pass
+STU0247,17,11,General,3.3,67.4,81.4,84,2,3,8.7,0.0,Yes,No,68.8,Good,Pass
+STU0248,15,10,Commerce,1.6,100.0,71.8,70,8,1,6.4,5.3,Yes,No,60.6,Average,Pass
+STU0249,14,10,Arts,0.9,85.4,73.4,56,5,6,6.7,0.2,Yes,No,63.3,Average,Pass
+STU0250,16,10,Science,1.9,87.2,88.5,69,2,3,9.4,1.9,Yes,Yes,47.3,Needs Improvement,Pass
+STU0251,16,11,General,3.5,74.4,50.2,82,7,5,7.3,3.5,Yes,No,48.9,Needs Improvement,Pass
+STU0252,16,12,Arts,3.7,89.9,57.7,31,10,3,9.0,4.4,Yes,No,57.0,Average,Pass
+STU0253,16,10,General,1.1,77.8,68.4,75,6,7,7.4,3.0,Yes,No,66.5,Good,Pass
+STU0254,16,10,General,1.6,78.9,57.5,91,2,5,7.4,6.5,Yes,Yes,68.2,Good,Pass
+STU0255,14,10,Science,1.9,88.7,77.7,81,4,2,6.9,4.9,Yes,No,56.7,Average,Pass
+STU0256,17,11,Science,2.4,64.1,63.2,74,6,7,8.1,4.8,Yes,No,53.7,Average,Pass
+STU0257,18,12,Science,1.1,99.6,51.1,36,10,6,8.6,1.0,Yes,No,41.9,Needs Improvement,Pass
+STU0258,15,9,Commerce,1.0,84.0,67.0,82,10,4,6.2,6.9,Yes,No,64.2,Average,Pass
+STU0259,13,9,General,1.8,96.1,68.6,83,10,0,6.8,1.9,Yes,No,55.6,Average,Pass
+STU0260,16,11,Science,2.9,70.2,80.0,65,9,4,8.1,7.0,Yes,No,85.3,Excellent,Pass
+STU0261,14,9,General,1.3,71.8,71.9,71,6,5,7.1,7.5,Yes,No,50.1,Average,Pass
+STU0262,17,12,Commerce,2.7,69.2,72.9,73,7,2,6.7,4.5,Yes,No,73.4,Good,Pass
+STU0263,15,10,Science,4.1,84.8,70.8,38,8,1,8.2,5.6,No,No,63.7,Average,Pass
+STU0264,14,9,Science,1.2,82.7,63.2,48,8,4,8.3,0.0,Yes,Yes,49.4,Needs Improvement,Pass
+STU0265,17,12,Arts,2.5,76.9,55.3,86,7,6,6.8,3.1,Yes,No,60.2,Average,Pass
+STU0266,15,9,Arts,4.1,70.8,70.3,99,2,2,7.4,5.7,Yes,Yes,66.4,Good,Pass
+STU0267,15,10,Commerce,2.3,68.1,61.0,49,9,3,6.0,5.3,Yes,Yes,52.8,Average,Pass
+STU0268,13,9,Science,2.1,81.5,91.3,58,1,0,6.3,1.1,Yes,Yes,63.4,Average,Pass
+STU0269,13,9,Arts,4.3,76.9,86.1,94,5,5,7.3,2.9,Yes,No,75.8,Good,Pass
+STU0270,15,9,Science,2.4,74.5,75.5,41,5,6,7.2,0.0,Yes,Yes,64.9,Average,Pass
+STU0271,15,9,General,4.2,99.0,71.7,48,10,6,6.2,4.3,Yes,Yes,69.5,Good,Pass
+STU0272,14,9,Science,3.3,81.1,64.7,33,1,3,6.5,0.0,Yes,Yes,44.9,Needs Improvement,Pass
+STU0273,13,9,Science,2.4,96.0,47.1,46,5,0,6.1,5.8,Yes,No,46.5,Needs Improvement,Pass
+STU0274,17,11,Commerce,3.4,76.1,62.8,75,4,3,7.7,5.9,Yes,No,57.9,Average,Pass
+STU0275,15,11,Commerce,3.2,84.7,67.5,54,1,7,5.2,2.6,Yes,No,43.0,Needs Improvement,Pass
+STU0276,15,10,Commerce,4.1,81.4,69.4,99,3,0,6.2,4.5,Yes,No,59.9,Average,Pass
+STU0277,14,10,Commerce,2.1,63.3,73.0,93,5,1,5.3,3.1,Yes,Yes,54.8,Average,Pass
+STU0278,15,11,General,2.9,97.7,79.8,93,10,6,7.6,4.0,No,No,60.2,Average,Pass
+STU0279,18,12,Commerce,2.7,80.5,55.6,81,4,4,5.4,1.2,Yes,Yes,53.4,Average,Pass
+STU0280,17,12,Commerce,3.7,90.2,55.8,79,9,1,7.2,4.7,Yes,No,57.2,Average,Pass
+STU0281,13,9,Commerce,1.5,73.7,87.8,66,8,0,8.8,0.2,Yes,No,74.5,Good,Pass
+STU0282,14,9,Science,4.1,80.2,77.6,100,9,3,8.9,0.0,Yes,No,72.5,Good,Pass
+STU0283,14,10,Commerce,3.4,72.5,60.1,36,9,4,5.4,3.3,Yes,Yes,65.0,Good,Pass
+STU0284,15,10,Science,1.2,95.6,64.4,81,8,6,7.5,3.1,Yes,Yes,61.6,Average,Pass
+STU0285,16,11,Arts,4.3,85.4,64.5,39,8,7,6.2,4.0,Yes,No,49.3,Needs Improvement,Pass
+STU0286,15,10,Science,5.6,86.0,66.5,54,2,3,6.0,2.2,Yes,Yes,67.1,Good,Pass
+STU0287,15,9,General,4.1,96.9,73.1,48,8,3,7.1,7.3,Yes,No,58.8,Average,Pass
+STU0288,14,10,Commerce,4.6,94.7,98.0,72,1,7,8.4,3.8,Yes,No,71.0,Good,Pass
+STU0289,15,11,General,2.9,90.4,68.8,85,8,6,7.8,4.0,Yes,No,58.0,Average,Pass
+STU0290,14,9,Commerce,0.7,66.4,75.9,35,7,1,6.5,3.9,Yes,Yes,51.1,Average,Pass
+STU0291,18,12,Science,0.5,74.3,40.7,72,8,5,7.9,5.5,Yes,No,56.2,Average,Pass
+STU0292,14,9,General,3.1,71.0,58.7,45,7,5,5.0,4.7,Yes,Yes,62.5,Average,Pass
+STU0293,16,12,Arts,2.1,90.0,84.4,35,4,1,6.4,4.4,Yes,No,67.3,Good,Pass
+STU0294,15,9,General,1.7,83.9,72.0,59,4,7,6.4,5.0,Yes,No,70.5,Good,Pass
+STU0295,17,12,Commerce,2.7,66.7,15.0,71,6,2,7.3,0.0,Yes,No,26.8,At Risk,Fail
+STU0296,16,12,Arts,3.6,79.9,76.1,44,5,4,7.0,0.0,Yes,No,52.1,Average,Pass
+STU0297,17,12,General,1.0,65.6,94.8,57,4,3,7.1,3.3,Yes,Yes,44.7,Needs Improvement,Pass
+STU0298,16,12,Arts,2.2,81.4,36.1,97,5,5,7.0,3.1,Yes,No,56.5,Average,Pass
+STU0299,18,12,Science,4.7,63.8,88.8,54,6,7,7.2,4.7,Yes,No,63.2,Average,Pass
+STU0300,15,11,Arts,1.5,87.8,24.4,100,3,3,7.7,3.5,Yes,No,41.5,Needs Improvement,Pass
+STU0301,17,12,Arts,3.9,86.2,80.1,89,7,3,7.3,4.7,Yes,No,65.6,Good,Pass
+STU0302,14,9,General,2.2,100.0,65.9,56,4,6,6.9,1.0,Yes,No,62.2,Average,Pass
+STU0303,15,11,Science,3.5,91.3,30.8,70,3,7,7.6,3.5,Yes,Yes,43.4,Needs Improvement,Pass
+STU0304,16,11,Commerce,4.2,77.3,72.7,80,5,7,8.0,0.8,Yes,Yes,59.5,Average,Pass
+STU0305,16,12,General,3.7,91.0,83.3,62,2,6,6.6,4.3,Yes,No,64.5,Average,Pass
+STU0306,15,10,Commerce,3.9,66.6,71.5,58,7,5,7.1,0.0,Yes,Yes,72.9,Good,Pass
+STU0307,16,10,Arts,1.4,71.4,74.8,53,8,6,8.4,4.2,Yes,No,59.0,Average,Pass
+STU0308,17,11,Commerce,4.2,85.7,59.8,39,10,7,6.1,0.6,No,Yes,57.6,Average,Pass
+STU0309,14,10,Science,1.7,58.3,38.1,31,3,0,9.0,2.7,Yes,Yes,23.4,At Risk,Fail
+STU0310,13,9,Arts,3.1,81.6,76.4,53,6,4,5.9,5.3,Yes,Yes,68.3,Good,Pass
+STU0311,15,10,Science,3.1,70.8,92.2,86,6,0,6.9,4.0,Yes,No,57.2,Average,Pass
+STU0312,16,10,Science,3.4,83.1,82.9,46,8,4,6.2,0.2,Yes,No,56.0,Average,Pass
+STU0313,16,10,Arts,3.2,70.1,36.2,42,7,3,9.4,2.2,Yes,Yes,38.3,Needs Improvement,Pass
+STU0314,14,10,Arts,1.7,86.7,43.3,53,9,2,6.7,0.5,Yes,Yes,40.8,Needs Improvement,Pass
+STU0315,14,10,General,1.1,82.2,53.3,72,9,7,6.7,0.1,Yes,Yes,51.3,Average,Pass
+STU0316,14,10,Science,3.9,97.4,42.1,45,2,5,6.8,3.7,Yes,Yes,52.3,Average,Pass
+STU0317,14,10,Science,3.0,82.1,66.7,45,4,4,7.3,4.6,Yes,No,46.8,Needs Improvement,Pass
+STU0318,16,11,General,4.2,73.5,71.9,37,7,7,6.9,4.4,Yes,Yes,65.9,Good,Pass
+STU0319,16,10,Science,2.7,79.3,44.5,53,6,0,7.1,4.7,No,Yes,44.8,Needs Improvement,Pass
+STU0320,16,12,Science,1.0,67.2,77.7,45,5,5,4.0,3.5,Yes,Yes,69.8,Good,Pass
+STU0321,18,12,Science,4.0,86.5,75.0,89,2,1,7.3,3.0,Yes,No,48.2,Needs Improvement,Pass
+STU0322,15,10,Commerce,2.3,88.5,57.8,94,6,1,7.2,1.4,Yes,No,57.4,Average,Pass
+STU0323,15,10,General,3.2,100.0,63.4,56,8,1,8.2,2.6,Yes,No,61.4,Average,Pass
+STU0324,17,11,General,2.0,75.2,36.8,36,1,4,8.5,0.9,Yes,No,35.4,Needs Improvement,Pass
+STU0325,16,12,Arts,4.9,79.1,61.0,36,6,5,7.0,1.8,Yes,No,61.2,Average,Pass
+STU0326,17,11,Science,1.7,75.7,66.1,53,10,6,8.0,3.7,Yes,No,65.2,Good,Pass
+STU0327,16,12,Science,2.4,84.3,68.5,62,6,3,6.1,3.3,Yes,No,57.4,Average,Pass
+STU0328,16,11,Commerce,2.9,86.2,71.7,67,10,7,8.0,9.6,Yes,No,76.3,Good,Pass
+STU0329,17,11,Science,1.4,81.4,69.7,51,4,2,6.6,0.8,Yes,Yes,37.0,Needs Improvement,Pass
+STU0330,15,10,Science,3.2,93.9,62.0,55,1,1,6.0,3.2,Yes,No,45.6,Needs Improvement,Pass
+STU0331,15,11,Science,4.8,75.2,70.3,50,7,0,7.0,0.7,No,No,69.0,Good,Pass
+STU0332,14,9,Science,2.2,92.8,81.0,66,3,1,8.6,2.7,Yes,No,65.7,Good,Pass
+STU0333,16,11,Commerce,3.3,87.9,64.6,79,1,3,7.4,2.8,No,Yes,60.5,Average,Pass
+STU0334,16,12,Arts,0.2,81.9,70.8,33,2,3,8.7,5.2,No,No,54.9,Average,Pass
+STU0335,15,9,Science,2.8,78.5,63.2,63,10,6,6.5,2.6,Yes,No,47.3,Needs Improvement,Pass
+STU0336,15,11,Commerce,2.4,100.0,56.3,76,8,1,8.2,3.1,Yes,Yes,65.3,Good,Pass
+STU0337,14,9,General,1.8,73.0,73.8,77,3,2,6.5,2.6,Yes,Yes,63.2,Average,Pass
+STU0338,16,11,Arts,4.2,85.3,57.7,70,6,7,7.4,0.7,Yes,Yes,60.5,Average,Pass
+STU0339,13,9,General,2.4,73.7,71.8,67,4,0,7.4,2.2,Yes,No,73.3,Good,Pass
+STU0340,18,12,Commerce,2.6,100.0,66.4,78,2,3,7.9,2.7,Yes,No,59.9,Average,Pass
+STU0341,14,9,General,2.3,91.8,61.4,56,10,1,7.5,3.6,Yes,No,40.7,Needs Improvement,Pass
+STU0342,16,12,Science,0.4,74.5,61.1,70,9,4,6.5,4.6,Yes,No,55.3,Average,Pass
+STU0343,17,12,Science,1.4,87.6,58.4,52,4,7,8.1,3.0,Yes,No,49.3,Needs Improvement,Pass
+STU0344,16,11,Science,4.0,84.8,41.3,61,4,1,8.9,3.0,No,Yes,60.1,Average,Pass
+STU0345,17,12,Commerce,0.2,76.3,71.7,38,9,2,6.6,0.1,Yes,Yes,57.2,Average,Pass
+STU0346,18,12,Commerce,1.8,90.3,69.5,54,5,3,5.4,4.6,Yes,Yes,51.1,Average,Pass
+STU0347,17,12,Science,2.3,86.3,78.7,40,4,6,7.7,2.1,Yes,No,71.4,Good,Pass
+STU0348,16,10,General,5.0,84.4,58.0,46,4,7,6.9,5.0,No,Yes,67.6,Good,Pass
+STU0349,16,11,Science,3.8,81.5,94.4,59,5,0,7.1,6.1,No,Yes,56.3,Average,Pass
+STU0350,14,9,Science,2.1,86.7,60.3,65,6,3,7.8,3.1,Yes,No,54.4,Average,Pass
+STU0351,15,11,Science,4.4,84.5,52.9,96,1,6,6.7,1.5,Yes,No,63.8,Average,Pass
+STU0352,14,9,Commerce,1.9,82.7,51.1,31,5,0,6.9,3.5,Yes,Yes,43.8,Needs Improvement,Pass
+STU0353,15,11,Science,4.1,74.9,40.0,93,5,6,7.1,4.2,Yes,No,54.4,Average,Pass
+STU0354,17,11,Science,1.1,100.0,89.0,53,3,1,8.7,2.9,No,No,56.5,Average,Pass
+STU0355,16,10,Science,4.1,70.4,86.6,81,4,4,7.2,2.4,Yes,No,57.8,Average,Pass
+STU0356,17,11,General,2.3,86.7,75.0,78,5,7,6.0,4.6,Yes,No,45.6,Needs Improvement,Pass
+STU0357,18,12,General,1.5,78.5,52.6,98,4,5,6.0,4.5,Yes,Yes,55.8,Average,Pass
+STU0358,16,12,Commerce,2.5,100.0,93.2,37,10,7,7.3,2.8,Yes,Yes,57.6,Average,Pass
+STU0359,14,10,Arts,3.1,72.1,60.7,98,6,4,6.1,0.2,Yes,Yes,53.4,Average,Pass
+STU0360,17,11,General,2.2,73.9,62.0,34,6,1,5.6,4.4,Yes,No,35.0,Needs Improvement,Pass
+STU0361,17,12,General,3.5,71.3,87.6,92,3,5,7.8,2.0,Yes,No,54.0,Average,Pass
+STU0362,13,9,Arts,2.1,85.6,75.9,76,10,4,7.9,3.9,Yes,No,67.5,Good,Pass
+STU0363,13,9,General,3.6,66.9,98.0,64,1,2,6.8,3.8,Yes,No,59.5,Average,Pass
+STU0364,15,9,General,3.4,76.7,69.7,58,6,0,7.5,0.0,Yes,Yes,56.6,Average,Pass
+STU0365,16,11,General,2.7,58.3,60.0,36,2,5,7.4,3.7,Yes,Yes,40.8,Needs Improvement,Pass
+STU0366,14,10,Commerce,2.2,84.6,56.8,86,8,4,7.8,4.5,Yes,Yes,55.0,Average,Pass
+STU0367,18,12,Science,3.0,76.5,38.3,81,4,6,7.8,4.8,Yes,Yes,56.9,Average,Pass
+STU0368,15,11,Science,3.5,65.6,61.8,96,3,1,4.6,3.7,Yes,No,52.4,Average,Pass
+STU0369,15,10,Commerce,5.4,93.9,83.2,81,1,4,7.0,0.0,Yes,No,75.4,Good,Pass
+STU0370,16,12,Commerce,4.0,67.6,75.0,97,8,6,7.7,6.1,Yes,Yes,76.5,Good,Pass
+STU0371,17,12,Commerce,4.0,90.8,66.3,92,4,7,6.8,4.3,Yes,No,63.8,Average,Pass
+STU0372,15,10,Commerce,6.7,74.3,51.1,60,3,7,7.2,1.1,Yes,Yes,51.0,Average,Pass
+STU0373,16,10,Commerce,3.4,99.6,69.4,79,9,1,8.0,1.9,Yes,No,59.2,Average,Pass
+STU0374,15,10,General,3.4,90.2,81.2,48,1,1,7.3,4.0,Yes,Yes,58.0,Average,Pass
+STU0375,13,9,Science,3.7,70.9,72.5,86,5,4,8.7,4.9,Yes,No,57.0,Average,Pass
+STU0376,13,9,Science,1.5,71.9,68.5,73,2,3,8.3,2.5,No,Yes,44.1,Needs Improvement,Pass
+STU0377,16,12,General,2.2,88.7,54.0,61,2,1,7.1,5.2,Yes,Yes,50.3,Average,Pass
+STU0378,15,10,General,2.2,79.1,79.0,74,1,0,7.0,0.0,No,No,70.5,Good,Pass
+STU0379,14,10,General,3.6,80.1,19.0,49,2,1,4.3,1.4,Yes,Yes,36.7,Needs Improvement,Pass
+STU0380,16,11,General,2.6,96.0,71.7,74,10,2,6.9,0.0,Yes,No,63.9,Average,Pass
+STU0381,17,11,General,3.0,73.8,98.0,63,5,5,5.8,1.7,Yes,Yes,57.7,Average,Pass
+STU0382,18,12,Science,4.2,83.0,43.4,52,10,0,7.4,6.5,Yes,No,63.0,Average,Pass
+STU0383,17,12,Commerce,3.9,92.5,62.4,99,3,0,7.4,7.6,Yes,Yes,65.9,Good,Pass
+STU0384,16,10,Science,2.6,90.9,65.9,34,8,2,7.9,4.0,Yes,No,62.7,Average,Pass
+STU0385,16,10,Arts,2.0,80.2,59.1,83,1,6,8.6,2.2,Yes,No,65.6,Good,Pass
+STU0386,17,12,General,4.2,78.8,81.5,44,2,7,7.2,3.1,Yes,No,60.5,Average,Pass
+STU0387,17,11,Science,3.8,62.9,73.1,45,1,3,9.5,4.4,Yes,Yes,54.7,Average,Pass
+STU0388,16,12,Commerce,0.8,70.4,68.3,40,9,0,7.4,0.4,Yes,No,63.0,Average,Pass
+STU0389,15,9,Science,2.4,85.5,78.0,37,7,0,5.9,2.4,Yes,Yes,61.6,Average,Pass
+STU0390,16,12,Science,3.0,80.5,66.3,38,8,6,6.6,6.4,Yes,No,42.2,Needs Improvement,Pass
+STU0391,17,11,Science,3.8,82.8,98.0,89,10,3,6.8,1.4,Yes,No,77.4,Good,Pass
+STU0392,15,9,Science,3.9,93.4,68.3,95,4,0,7.8,2.0,Yes,No,57.1,Average,Pass
+STU0393,16,11,General,3.2,68.9,68.9,71,8,6,6.3,3.5,Yes,No,68.5,Good,Pass
+STU0394,15,11,Commerce,3.5,79.4,40.3,30,6,4,6.9,4.1,Yes,Yes,54.2,Average,Pass
+STU0395,14,9,General,2.9,84.1,57.8,91,6,2,7.0,2.2,Yes,Yes,45.8,Needs Improvement,Pass
+STU0396,15,10,Arts,2.0,74.3,83.2,72,7,3,6.8,3.7,No,Yes,61.9,Average,Pass
+STU0397,18,12,Science,2.5,97.7,46.0,66,5,1,8.0,4.7,Yes,No,53.0,Average,Pass
+STU0398,16,10,Science,2.8,92.0,33.6,97,1,7,7.8,7.4,Yes,Yes,56.6,Average,Pass
+STU0399,15,10,General,2.8,85.2,66.5,59,1,6,8.4,3.2,Yes,No,61.9,Average,Pass
+STU0400,16,10,Science,0.4,100.0,86.6,55,6,1,6.9,3.4,Yes,No,68.2,Good,Pass
+STU0401,15,10,General,2.3,65.5,66.6,85,6,5,8.4,6.6,Yes,No,61.2,Average,Pass
+STU0402,17,12,Science,2.9,81.9,61.0,67,8,1,5.8,2.4,Yes,Yes,57.3,Average,Pass
+STU0403,18,12,Arts,2.4,86.0,38.1,80,6,3,5.8,0.9,Yes,Yes,60.6,Average,Pass
+STU0404,15,9,General,2.5,71.9,72.8,79,2,5,6.0,4.0,No,Yes,72.8,Good,Pass
+STU0405,17,12,Science,3.4,85.3,75.9,89,4,0,7.2,5.7,Yes,No,66.4,Good,Pass
+STU0406,17,12,Science,1.5,69.8,39.3,52,5,5,8.4,4.2,Yes,Yes,49.4,Needs Improvement,Pass
+STU0407,16,10,General,0.8,89.6,83.0,35,10,1,6.6,3.3,Yes,Yes,61.4,Average,Pass
+STU0408,18,12,Science,2.4,93.6,77.5,63,6,5,6.7,0.6,Yes,Yes,66.6,Good,Pass
+STU0409,14,9,Commerce,3.8,85.0,83.0,75,7,3,7.0,3.4,No,No,64.6,Average,Pass
+STU0410,16,12,Commerce,4.9,61.6,74.8,88,8,0,7.8,6.0,Yes,No,79.3,Good,Pass
+STU0411,15,11,Science,3.8,71.4,75.8,48,4,6,6.7,1.0,Yes,Yes,57.2,Average,Pass
+STU0412,15,11,General,1.0,88.2,73.8,82,10,2,6.7,3.0,No,Yes,67.7,Good,Pass
+STU0413,14,9,General,2.5,82.2,79.0,89,7,7,5.9,2.7,Yes,No,65.2,Good,Pass
+STU0414,17,12,Science,3.1,52.4,38.7,87,9,6,6.6,2.1,Yes,Yes,44.3,Needs Improvement,Pass
+STU0415,15,9,General,3.0,95.7,43.5,87,8,1,8.4,4.0,Yes,No,54.7,Average,Pass
+STU0416,14,10,Science,3.5,83.5,55.0,100,7,4,7.3,4.4,Yes,No,56.9,Average,Pass
+STU0417,15,9,Science,1.7,73.0,64.1,76,1,2,6.5,4.4,Yes,No,53.3,Average,Pass
+STU0418,17,12,Commerce,2.9,92.9,71.8,56,6,4,8.4,1.5,Yes,No,63.0,Average,Pass
+STU0419,13,9,General,3.3,74.5,70.9,60,2,4,6.6,0.2,Yes,No,49.3,Needs Improvement,Pass
+STU0420,17,12,Science,3.8,74.4,82.8,83,7,2,8.6,4.0,No,Yes,76.4,Good,Pass
+STU0421,15,11,Science,1.8,85.9,83.2,46,8,5,8.6,2.5,Yes,No,71.5,Good,Pass
+STU0422,15,9,Commerce,2.4,100.0,52.9,72,6,2,7.3,7.2,Yes,Yes,67.8,Good,Pass
+STU0423,15,9,General,0.2,99.9,69.6,70,4,7,5.7,7.3,No,No,55.1,Average,Pass
+STU0424,15,9,Science,2.0,86.0,53.3,77,1,7,9.5,7.5,Yes,No,54.1,Average,Pass
+STU0425,16,11,Commerce,2.1,87.1,63.2,59,7,1,7.6,1.6,Yes,Yes,61.8,Average,Pass
+STU0426,17,12,Arts,1.5,90.7,70.8,82,7,5,6.9,4.6,Yes,No,56.2,Average,Pass
+STU0427,14,10,Science,3.0,68.2,15.0,35,5,7,8.2,5.2,Yes,Yes,45.7,Needs Improvement,Pass
+STU0428,18,12,Science,2.7,89.1,98.0,83,8,1,7.9,5.0,Yes,Yes,68.5,Good,Pass
+STU0429,13,9,Science,0.2,73.9,74.5,87,8,5,8.5,2.8,Yes,No,47.9,Needs Improvement,Pass
+STU0430,16,12,Commerce,3.1,85.5,57.1,92,6,7,6.5,6.1,Yes,No,62.2,Average,Pass
+STU0431,16,12,Commerce,1.6,79.5,94.9,95,1,1,7.5,3.5,Yes,No,56.1,Average,Pass
+STU0432,17,12,General,3.4,87.5,60.8,54,9,4,6.0,3.8,Yes,Yes,59.4,Average,Pass
+STU0433,15,11,Arts,1.2,83.3,68.0,33,5,6,7.9,0.4,Yes,Yes,59.1,Average,Pass
+STU0434,16,12,Arts,2.8,48.2,58.7,76,7,2,7.2,4.8,Yes,No,61.3,Average,Pass
+STU0435,14,9,General,2.4,84.0,90.8,36,10,1,7.5,3.0,Yes,No,56.3,Average,Pass
+STU0436,15,9,Commerce,3.2,89.1,64.4,49,4,3,7.1,4.4,Yes,No,53.4,Average,Pass
+STU0437,14,9,Commerce,3.0,86.9,68.2,79,7,2,6.9,4.0,Yes,No,54.3,Average,Pass
+STU0438,17,11,General,2.5,80.9,84.1,72,1,5,6.3,3.9,Yes,No,53.4,Average,Pass
+STU0439,17,11,Science,0.9,100.0,74.8,73,9,2,8.0,3.4,Yes,No,56.0,Average,Pass
+STU0440,17,11,Arts,1.0,85.4,65.2,83,1,3,8.7,5.1,Yes,Yes,52.1,Average,Pass
+STU0441,17,12,General,2.1,86.8,82.7,41,6,7,6.6,3.1,No,No,64.7,Average,Pass
+STU0442,15,9,Science,2.8,93.5,98.0,86,4,4,7.8,0.6,Yes,No,72.4,Good,Pass
+STU0443,17,11,Commerce,2.0,86.0,70.8,71,1,7,7.6,4.6,Yes,No,50.0,Average,Pass
+STU0444,15,9,Science,3.6,72.1,67.8,59,5,5,7.2,1.9,Yes,No,69.4,Good,Pass
+STU0445,15,10,Science,2.5,55.2,68.6,62,10,7,5.7,0.9,Yes,No,67.1,Good,Pass
+STU0446,15,11,Commerce,1.6,76.8,85.7,66,2,1,5.9,1.5,No,Yes,47.0,Needs Improvement,Pass
+STU0447,17,12,Science,2.5,90.4,57.0,69,3,7,6.4,4.1,Yes,No,65.8,Good,Pass
+STU0448,17,11,General,3.1,78.1,61.8,53,2,7,5.1,3.3,Yes,No,57.3,Average,Pass
+STU0449,15,9,General,3.2,90.8,42.9,45,2,0,8.6,0.0,Yes,No,46.7,Needs Improvement,Pass
+STU0450,16,11,General,5.1,83.6,48.2,42,3,2,7.6,2.7,Yes,Yes,58.1,Average,Pass
+STU0451,13,9,Science,2.0,96.2,58.2,54,6,3,7.2,5.8,Yes,Yes,55.3,Average,Pass
+STU0452,17,12,Science,2.7,78.8,65.2,48,8,3,5.0,2.6,Yes,No,59.6,Average,Pass
+STU0453,17,11,Science,3.3,87.1,92.5,66,7,6,5.4,3.2,Yes,No,70.4,Good,Pass
+STU0454,14,9,Science,2.8,87.6,74.0,94,8,5,7.2,5.6,Yes,No,63.3,Average,Pass
+STU0455,14,9,General,2.2,98.5,52.3,37,8,1,9.2,5.1,Yes,Yes,39.3,Needs Improvement,Pass
+STU0456,14,9,Commerce,0.9,63.2,55.1,51,4,4,6.5,5.5,Yes,No,48.9,Needs Improvement,Pass
+STU0457,16,12,Science,2.2,77.0,86.6,33,10,7,8.1,0.0,Yes,No,63.6,Average,Pass
+STU0458,14,10,General,1.5,91.3,82.9,99,2,3,6.7,7.0,Yes,Yes,66.4,Good,Pass
+STU0459,18,12,Commerce,0.6,99.0,66.4,79,7,7,7.3,4.8,Yes,Yes,65.1,Good,Pass
+STU0460,15,11,Science,1.8,84.6,59.4,47,2,5,8.4,8.4,Yes,No,48.2,Needs Improvement,Pass
+STU0461,17,11,Science,1.5,78.8,82.9,59,8,7,6.9,1.9,No,Yes,70.6,Good,Pass
+STU0462,13,9,Arts,3.5,90.3,51.1,81,1,7,6.5,0.0,Yes,No,59.4,Average,Pass
+STU0463,17,12,General,3.6,91.6,71.9,97,3,0,8.6,3.5,Yes,No,62.4,Average,Pass
+STU0464,15,10,Science,1.7,78.0,98.0,70,4,6,7.2,2.9,Yes,No,63.8,Average,Pass
+STU0465,17,11,General,2.5,85.6,69.1,49,7,1,8.3,4.8,Yes,Yes,70.4,Good,Pass
+STU0466,17,11,General,0.5,95.0,54.4,79,1,6,6.5,5.6,No,No,42.5,Needs Improvement,Pass
+STU0467,16,11,General,2.2,100.0,72.2,78,3,6,8.6,3.3,Yes,No,60.4,Average,Pass
+STU0468,17,12,Science,3.3,90.2,58.9,75,4,2,7.5,3.0,Yes,No,47.5,Needs Improvement,Pass
+STU0469,15,9,Science,3.8,82.5,45.1,33,8,0,7.6,4.5,Yes,No,56.1,Average,Pass
+STU0470,16,11,General,1.9,81.4,76.5,80,10,3,7.3,3.0,Yes,No,58.3,Average,Pass
+STU0471,14,10,Science,4.1,88.1,82.8,31,7,2,6.7,2.8,Yes,No,59.3,Average,Pass
+STU0472,15,10,Arts,0.9,80.7,61.3,94,6,4,7.2,5.6,Yes,No,50.7,Average,Pass
+STU0473,13,9,General,1.2,84.1,60.3,92,4,0,6.8,6.0,Yes,No,50.3,Average,Pass
+STU0474,14,9,Science,3.7,70.4,51.6,70,9,0,8.2,5.7,Yes,Yes,46.7,Needs Improvement,Pass
+STU0475,15,10,General,4.9,96.3,63.8,75,2,3,7.0,3.2,Yes,Yes,46.4,Needs Improvement,Pass
+STU0476,14,10,General,3.4,69.5,57.6,34,2,6,5.7,0.0,No,No,53.4,Average,Pass
+STU0477,14,10,Arts,2.7,77.2,50.8,92,3,2,5.5,3.2,Yes,Yes,36.3,Needs Improvement,Pass
+STU0478,17,11,Commerce,0.2,83.1,94.4,49,3,2,5.5,2.0,Yes,No,60.3,Average,Pass
+STU0479,16,11,General,0.3,100.0,73.0,48,5,1,7.8,3.2,Yes,No,64.1,Average,Pass
+STU0480,14,10,Commerce,3.0,77.4,74.6,80,10,2,6.0,2.2,Yes,No,61.4,Average,Pass
+STU0481,16,10,Arts,2.4,74.7,79.3,96,7,2,7.5,3.5,Yes,Yes,73.3,Good,Pass
+STU0482,15,9,General,1.4,75.9,77.6,65,4,2,7.3,1.4,Yes,No,54.6,Average,Pass
+STU0483,17,11,Arts,2.9,100.0,59.8,66,3,2,7.1,0.9,Yes,Yes,69.5,Good,Pass
+STU0484,16,10,Science,2.9,51.1,70.1,68,7,2,7.6,5.9,Yes,No,51.4,Average,Pass
+STU0485,15,9,Science,4.0,71.0,62.0,50,3,5,7.4,1.6,Yes,No,39.1,Needs Improvement,Pass
+STU0486,15,10,Science,3.0,100.0,72.6,72,10,2,4.5,3.5,Yes,No,62.5,Average,Pass
+STU0487,14,10,Commerce,4.3,88.5,71.1,98,5,6,6.9,5.4,Yes,No,80.4,Excellent,Pass
+STU0488,16,10,Commerce,2.8,69.8,60.3,57,6,4,7.6,5.3,Yes,No,58.6,Average,Pass
+STU0489,15,11,Commerce,2.7,81.5,46.1,84,10,5,8.8,5.1,Yes,Yes,56.8,Average,Pass
+STU0490,15,11,Commerce,4.1,82.7,68.2,84,4,4,8.9,4.1,Yes,Yes,67.5,Good,Pass
+STU0491,17,11,General,1.6,91.3,62.9,90,5,7,5.8,4.9,Yes,Yes,67.6,Good,Pass
+STU0492,17,11,General,6.3,100.0,37.6,81,6,2,6.9,6.2,Yes,No,59.7,Average,Pass
+STU0493,16,11,Science,3.3,86.3,73.6,95,3,7,5.6,4.4,Yes,Yes,85.2,Excellent,Pass
+STU0494,16,10,Arts,3.3,76.1,80.5,80,1,1,8.7,0.0,Yes,Yes,57.2,Average,Pass
+STU0495,18,12,Arts,3.5,90.7,98.0,99,3,1,8.2,2.4,Yes,Yes,77.9,Good,Pass
+STU0496,17,11,Commerce,5.1,74.3,60.1,80,2,6,7.6,4.9,Yes,No,67.2,Good,Pass
+STU0497,14,10,Science,3.8,70.6,57.9,89,7,7,7.4,2.2,Yes,Yes,59.4,Average,Pass
+STU0498,16,11,General,0.8,62.6,49.4,93,1,0,8.6,6.7,No,No,36.9,Needs Improvement,Pass
+STU0499,14,10,General,4.6,64.8,69.1,99,4,4,8.4,3.4,Yes,Yes,72.9,Good,Pass
+STU0500,17,11,Arts,2.4,72.1,69.0,72,9,4,8.4,3.7,Yes,No,61.8,Average,Pass
+STU0501,15,11,General,2.9,69.0,53.8,80,6,1,7.7,5.7,Yes,Yes,56.3,Average,Pass
+STU0502,18,12,General,1.2,85.4,63.4,98,7,4,6.9,3.1,Yes,No,45.6,Needs Improvement,Pass
+STU0503,16,12,Science,3.5,68.8,36.3,56,7,5,8.0,3.9,Yes,Yes,58.3,Average,Pass
+STU0504,16,11,Arts,2.0,47.4,79.9,38,3,4,8.0,5.3,Yes,No,53.7,Average,Pass
+STU0505,15,11,Commerce,2.9,70.5,54.4,92,7,4,7.0,0.6,No,No,55.2,Average,Pass
+STU0506,18,12,General,2.4,76.8,65.5,74,3,7,6.8,2.9,Yes,Yes,62.0,Average,Pass
+STU0507,15,10,Science,5.2,75.3,44.6,60,7,1,8.3,5.2,Yes,No,52.6,Average,Pass
+STU0508,18,12,Commerce,5.3,98.7,57.3,80,7,4,8.9,3.6,Yes,Yes,64.6,Average,Pass
+STU0509,14,10,General,2.9,75.3,61.8,32,9,2,6.5,6.4,Yes,No,51.5,Average,Pass
+STU0510,14,9,Science,2.9,91.7,65.8,63,10,7,6.9,0.3,Yes,No,62.5,Average,Pass
+STU0511,15,9,General,2.3,81.8,73.2,48,1,2,7.6,0.1,No,Yes,69.1,Good,Pass
+STU0512,18,12,Commerce,4.2,81.5,87.6,50,3,6,7.7,5.0,Yes,No,72.8,Good,Pass
+STU0513,13,9,General,2.4,72.8,77.0,98,6,5,6.7,5.2,Yes,Yes,56.6,Average,Pass
+STU0514,15,10,General,2.3,81.4,80.4,69,4,1,9.1,3.1,Yes,No,74.0,Good,Pass
+STU0515,15,10,Science,4.0,73.6,87.7,39,7,6,7.6,4.3,Yes,Yes,64.9,Average,Pass
+STU0516,14,9,General,2.1,83.9,74.5,55,9,1,7.7,5.0,Yes,No,58.3,Average,Pass
+STU0517,15,10,Science,2.8,79.4,65.4,47,3,2,9.0,1.9,Yes,Yes,62.3,Average,Pass
+STU0518,15,11,Arts,0.8,71.6,81.1,94,9,2,6.8,2.1,Yes,No,44.6,Needs Improvement,Pass
+STU0519,15,9,Arts,3.7,92.9,82.1,50,9,5,7.1,3.9,Yes,Yes,67.9,Good,Pass
+STU0520,16,12,General,5.2,86.7,75.7,55,10,3,5.9,5.3,Yes,No,63.2,Average,Pass
+STU0521,16,12,Science,3.7,77.1,44.2,53,1,4,7.0,1.2,Yes,Yes,52.8,Average,Pass
+STU0522,16,10,Science,4.6,83.6,53.4,42,3,4,5.7,3.1,Yes,Yes,58.8,Average,Pass
+STU0523,15,9,Arts,1.7,81.1,61.9,85,2,1,7.9,3.0,Yes,Yes,52.2,Average,Pass
+STU0524,16,11,Commerce,3.1,72.5,77.7,70,2,1,7.6,4.3,Yes,No,55.1,Average,Pass
+STU0525,15,9,Commerce,1.6,82.8,65.7,61,1,2,6.9,3.5,Yes,Yes,59.1,Average,Pass
+STU0526,15,10,Science,2.5,75.2,83.1,58,5,1,7.1,2.4,Yes,No,59.9,Average,Pass
+STU0527,17,12,Science,3.8,71.6,85.7,77,1,7,8.0,6.0,Yes,No,65.2,Good,Pass
+STU0528,16,12,General,2.9,64.1,84.0,36,3,3,6.1,2.4,Yes,Yes,57.8,Average,Pass
+STU0529,16,12,Science,1.0,78.1,84.1,96,10,3,7.4,2.9,Yes,Yes,78.9,Good,Pass
+STU0530,15,10,Commerce,1.2,88.2,50.4,70,9,5,7.9,0.3,Yes,Yes,58.9,Average,Pass
+STU0531,16,11,General,1.1,74.4,73.2,46,10,6,5.4,2.1,Yes,Yes,55.3,Average,Pass
+STU0532,17,11,Science,3.4,100.0,56.9,68,1,5,7.9,4.5,Yes,No,43.2,Needs Improvement,Pass
+STU0533,15,10,Arts,5.4,91.7,41.3,90,7,4,5.5,4.1,No,No,48.2,Needs Improvement,Pass
+STU0534,17,11,Science,4.5,96.3,61.7,42,7,7,7.1,4.7,No,Yes,60.5,Average,Pass
+STU0535,14,9,General,0.4,90.7,85.9,67,2,7,6.0,4.6,Yes,Yes,58.8,Average,Pass
+STU0536,13,9,Arts,4.6,100.0,72.9,72,10,1,8.6,7.7,Yes,No,63.9,Average,Pass
+STU0537,17,11,General,4.0,73.3,96.3,87,5,1,6.0,2.0,Yes,Yes,70.5,Good,Pass
+STU0538,14,9,Science,0.9,53.8,68.7,70,10,3,5.5,0.3,Yes,No,48.8,Needs Improvement,Pass
+STU0539,14,9,Commerce,2.4,77.1,98.0,82,2,6,7.3,1.4,Yes,No,59.5,Average,Pass
+STU0540,17,12,General,4.2,88.1,68.7,84,7,7,6.8,2.1,Yes,Yes,74.6,Good,Pass
+STU0541,16,12,Science,3.5,83.7,66.3,93,2,5,5.7,1.6,Yes,No,70.4,Good,Pass
+STU0542,16,11,Science,1.2,85.0,46.8,55,10,5,7.7,3.7,Yes,No,45.0,Needs Improvement,Pass
+STU0543,17,12,Science,3.6,96.5,82.7,79,7,1,5.2,6.0,Yes,No,66.0,Good,Pass
+STU0544,17,12,General,0.2,86.2,58.5,47,1,4,6.2,6.6,No,No,27.9,At Risk,Fail
+STU0545,13,9,Arts,2.5,90.8,56.3,89,3,1,6.6,4.5,Yes,No,41.7,Needs Improvement,Pass
+STU0546,15,10,Arts,4.2,71.7,85.2,97,4,4,8.0,7.8,Yes,No,62.2,Average,Pass
+STU0547,15,10,Arts,2.8,70.0,83.4,50,1,1,8.5,2.8,Yes,No,63.5,Average,Pass
+STU0548,14,9,Commerce,2.2,99.8,83.0,69,1,0,8.3,0.2,Yes,No,52.7,Average,Pass
+STU0549,16,12,Commerce,3.9,83.1,60.6,88,10,7,7.0,5.6,Yes,No,60.8,Average,Pass
+STU0550,15,10,Commerce,4.0,75.1,65.2,31,10,7,4.8,0.0,Yes,No,62.5,Average,Pass
+STU0551,14,10,Arts,4.4,75.2,65.1,80,6,5,7.6,2.0,No,Yes,63.8,Average,Pass
+STU0552,14,9,Science,3.9,74.9,77.7,88,10,5,8.7,4.5,Yes,No,64.2,Average,Pass
+STU0553,13,9,General,4.2,74.2,89.3,91,7,1,8.4,3.3,Yes,Yes,84.7,Excellent,Pass
+STU0554,17,12,General,3.7,67.9,71.5,43,1,4,7.7,3.1,Yes,Yes,54.7,Average,Pass
+STU0555,15,9,Science,3.1,65.5,95.6,83,8,5,6.0,1.1,Yes,Yes,71.1,Good,Pass
+STU0556,16,10,Commerce,2.9,79.9,79.5,85,1,4,6.7,3.5,Yes,Yes,58.2,Average,Pass
+STU0557,16,10,Science,2.5,75.5,62.5,30,9,2,9.1,5.5,Yes,No,57.7,Average,Pass
+STU0558,16,10,General,1.3,94.2,78.4,80,4,3,5.8,3.5,No,Yes,66.5,Good,Pass
+STU0559,15,11,General,1.6,85.2,91.6,74,2,6,6.1,1.8,Yes,No,74.6,Good,Pass
+STU0560,15,10,General,2.4,84.9,96.0,98,3,2,8.1,1.0,Yes,No,60.3,Average,Pass
+STU0561,14,9,Science,3.1,73.8,83.8,33,7,7,6.8,1.9,Yes,Yes,73.6,Good,Pass
+STU0562,16,10,Science,4.6,80.7,66.4,98,9,6,6.0,4.3,Yes,Yes,74.3,Good,Pass
+STU0563,17,12,Science,2.7,86.0,62.7,70,6,7,8.7,4.2,No,No,67.3,Good,Pass
+STU0564,17,11,Science,4.1,89.9,74.6,49,2,4,7.7,1.9,Yes,No,60.7,Average,Pass
+STU0565,15,11,Science,4.1,81.0,91.1,57,10,1,6.8,0.0,Yes,Yes,68.5,Good,Pass
+STU0566,15,11,Science,2.5,93.9,72.5,84,8,0,6.1,4.3,Yes,Yes,68.2,Good,Pass
+STU0567,16,12,General,3.5,82.1,72.8,100,5,4,9.2,1.7,Yes,Yes,74.8,Good,Pass
+STU0568,14,9,Science,2.5,90.7,66.8,52,6,3,7.2,4.9,Yes,Yes,70.1,Good,Pass
+STU0569,15,10,Science,4.5,76.6,61.1,99,10,0,8.6,2.0,No,Yes,65.2,Good,Pass
+STU0570,15,11,General,3.6,62.1,63.6,74,4,7,8.1,1.5,Yes,No,59.5,Average,Pass
+STU0571,16,10,Commerce,1.3,85.0,68.0,43,1,7,6.7,3.8,No,Yes,33.6,At Risk,Fail
+STU0572,18,12,General,3.0,90.0,91.8,72,2,2,6.7,8.2,Yes,Yes,50.9,Average,Pass
+STU0573,15,10,Arts,4.9,88.3,62.4,86,7,5,8.6,5.0,Yes,No,64.6,Average,Pass
+STU0574,16,12,General,2.6,86.6,66.8,33,10,3,8.7,3.8,Yes,No,51.0,Average,Pass
+STU0575,18,12,Arts,3.4,78.2,53.0,35,8,3,5.3,4.2,Yes,No,58.7,Average,Pass
+STU0576,17,11,Commerce,3.5,73.1,76.7,30,7,4,7.7,0.0,Yes,No,51.0,Average,Pass
+STU0577,16,12,Arts,1.5,88.1,86.5,70,4,3,7.1,1.3,Yes,No,56.4,Average,Pass
+STU0578,15,11,Commerce,3.4,86.7,90.4,34,5,6,6.2,0.0,Yes,Yes,63.7,Average,Pass
+STU0579,17,12,Science,1.1,75.8,69.1,96,1,1,7.5,7.0,Yes,Yes,60.7,Average,Pass
+STU0580,15,10,Commerce,2.0,94.2,74.6,39,4,5,5.9,6.6,Yes,No,51.6,Average,Pass
+STU0581,14,10,Science,4.1,72.3,63.7,35,7,7,6.7,4.3,Yes,No,63.6,Average,Pass
+STU0582,17,11,General,3.2,75.6,73.9,48,10,6,6.4,3.8,Yes,No,65.0,Good,Pass
+STU0583,14,9,Science,2.4,100.0,70.7,84,10,0,6.7,0.4,Yes,Yes,70.8,Good,Pass
+STU0584,15,10,Science,3.4,91.6,66.9,94,9,0,7.1,3.1,Yes,No,69.0,Good,Pass
+STU0585,16,12,Science,2.7,78.1,68.1,47,1,5,6.2,7.1,Yes,Yes,53.7,Average,Pass
+STU0586,17,11,General,2.8,85.2,72.8,66,9,7,8.8,3.8,Yes,No,54.2,Average,Pass
+STU0587,13,9,Science,3.6,83.7,61.6,84,3,6,7.7,2.4,Yes,No,59.5,Average,Pass
+STU0588,16,10,Arts,1.9,51.8,62.4,86,7,7,9.0,0.0,Yes,Yes,60.1,Average,Pass
+STU0589,14,9,General,2.9,72.0,91.6,40,10,1,7.0,6.3,Yes,Yes,65.5,Good,Pass
+STU0590,15,9,Science,2.4,81.4,98.0,89,9,4,6.7,3.4,Yes,No,64.6,Average,Pass
+STU0591,16,12,General,0.8,78.1,47.9,91,7,5,9.0,0.0,Yes,No,62.8,Average,Pass
+STU0592,14,10,Science,1.6,84.7,47.1,82,3,4,6.6,1.7,Yes,Yes,51.7,Average,Pass
+STU0593,16,10,Science,4.8,94.4,51.6,67,6,6,7.0,0.9,Yes,No,56.6,Average,Pass
+STU0594,17,11,Arts,3.3,78.5,64.5,57,8,1,7.9,3.2,Yes,Yes,55.6,Average,Pass
+STU0595,14,9,General,1.1,70.4,79.4,93,6,3,6.0,3.9,Yes,Yes,73.1,Good,Pass
+STU0596,14,10,Science,0.9,85.6,74.9,91,5,3,7.9,2.5,Yes,Yes,64.6,Average,Pass
+STU0597,17,11,Commerce,2.7,78.4,68.6,66,5,7,7.8,5.1,Yes,No,68.5,Good,Pass
+STU0598,16,11,Science,4.8,80.3,73.9,82,6,1,8.5,3.7,No,Yes,56.6,Average,Pass
+STU0599,18,12,Commerce,2.6,78.8,55.6,58,1,2,8.1,5.6,Yes,No,43.7,Needs Improvement,Pass
+STU0600,17,11,Arts,4.4,100.0,62.3,82,10,0,8.5,2.8,Yes,Yes,62.0,Average,Pass
+STU0601,16,10,Arts,3.2,57.4,65.7,36,2,1,7.1,9.6,Yes,No,48.0,Needs Improvement,Pass
+STU0602,18,12,Arts,3.4,77.7,42.2,94,10,7,6.3,2.4,Yes,No,59.5,Average,Pass
+STU0603,18,12,Science,1.1,82.0,48.6,66,1,6,9.3,1.7,Yes,Yes,47.6,Needs Improvement,Pass
+STU0604,16,11,Arts,4.0,73.4,49.2,72,6,2,5.7,1.4,No,Yes,50.7,Average,Pass
+STU0605,16,12,Arts,2.4,91.9,77.5,43,5,5,5.8,3.1,Yes,Yes,54.9,Average,Pass
+STU0606,17,12,Arts,3.9,90.9,69.7,67,6,4,7.8,0.1,Yes,Yes,64.8,Average,Pass
+STU0607,18,12,Science,1.8,81.5,75.2,30,5,7,8.8,4.1,Yes,No,66.9,Good,Pass
+STU0608,15,9,Commerce,3.0,79.0,38.4,93,9,2,7.4,0.0,Yes,No,43.6,Needs Improvement,Pass
+STU0609,16,11,Commerce,3.2,80.8,43.7,83,1,7,8.2,3.8,Yes,No,57.0,Average,Pass
+STU0610,16,10,Science,2.6,80.8,75.9,62,10,2,5.2,0.8,Yes,No,71.1,Good,Pass
+STU0611,15,11,Science,3.3,81.1,24.3,89,7,5,6.7,2.7,Yes,No,50.5,Average,Pass
+STU0612,16,11,Commerce,2.5,79.9,84.4,87,8,3,5.3,4.7,Yes,Yes,60.9,Average,Pass
+STU0613,17,12,Arts,2.0,84.8,38.7,38,2,5,8.0,8.1,Yes,Yes,53.2,Average,Pass
+STU0614,18,12,Science,4.8,90.3,78.7,33,1,2,5.7,1.3,Yes,Yes,53.1,Average,Pass
+STU0615,14,10,General,4.1,68.5,52.7,48,4,6,5.9,3.2,Yes,No,54.2,Average,Pass
+STU0616,15,11,Commerce,1.8,70.4,81.7,30,4,5,7.7,2.1,Yes,Yes,49.7,Needs Improvement,Pass
+STU0617,16,11,General,3.5,62.8,98.0,70,8,2,8.3,1.8,Yes,No,53.6,Average,Pass
+STU0618,14,10,Commerce,1.9,91.5,31.9,67,9,7,7.0,2.1,No,Yes,52.1,Average,Pass
+STU0619,14,9,Commerce,1.3,84.8,76.4,68,5,5,7.8,5.1,Yes,No,49.1,Needs Improvement,Pass
+STU0620,14,9,Arts,4.1,87.6,38.9,35,8,3,7.7,2.5,No,Yes,53.1,Average,Pass
+STU0621,18,12,General,0.7,66.3,72.4,95,1,1,7.0,8.0,Yes,No,56.5,Average,Pass
+STU0622,16,10,Commerce,4.0,100.0,62.9,99,8,7,6.1,4.3,Yes,Yes,84.5,Excellent,Pass
+STU0623,16,12,Commerce,2.5,75.3,67.9,71,1,6,7.8,1.5,Yes,Yes,59.1,Average,Pass
+STU0624,14,10,Arts,2.5,83.9,52.3,30,7,5,7.8,2.8,Yes,Yes,62.8,Average,Pass
+STU0625,16,12,Arts,3.3,91.4,77.7,58,4,6,8.1,1.9,Yes,No,67.8,Good,Pass
+STU0626,14,10,Science,3.5,71.1,44.3,80,5,4,7.5,5.1,Yes,No,50.5,Average,Pass
+STU0627,18,12,Commerce,1.8,76.0,84.6,83,3,1,6.0,0.2,Yes,Yes,43.9,Needs Improvement,Pass
+STU0628,13,9,Commerce,3.7,84.0,59.9,47,5,1,7.9,0.8,Yes,No,67.6,Good,Pass
+STU0629,15,11,General,2.9,100.0,45.0,88,9,0,7.2,2.3,Yes,No,48.5,Needs Improvement,Pass
+STU0630,18,12,Commerce,1.2,85.3,89.9,98,9,0,6.7,4.9,Yes,No,72.8,Good,Pass
+STU0631,18,12,Commerce,2.6,99.7,65.0,66,4,5,6.9,6.0,No,No,60.8,Average,Pass
+STU0632,16,12,General,4.5,95.3,94.6,57,3,6,6.5,6.3,No,Yes,62.0,Average,Pass
+STU0633,13,9,Commerce,4.9,86.0,84.3,67,6,1,8.1,4.6,Yes,No,69.2,Good,Pass
+STU0634,15,10,Science,3.7,71.1,54.0,31,7,4,5.8,3.3,Yes,No,69.0,Good,Pass
+STU0635,14,9,Science,1.3,93.7,64.7,67,2,0,6.2,5.1,Yes,No,60.2,Average,Pass
+STU0636,15,9,Science,3.4,65.5,67.8,31,8,3,6.9,1.2,Yes,Yes,54.0,Average,Pass
+STU0637,16,11,Science,3.9,99.6,88.9,32,10,6,8.8,0.0,Yes,No,68.2,Good,Pass
+STU0638,15,11,Commerce,3.7,84.2,72.6,69,9,6,8.3,4.4,Yes,Yes,70.0,Good,Pass
+STU0639,17,12,General,3.8,52.8,68.6,66,6,7,5.6,1.5,No,No,56.7,Average,Pass
+STU0640,17,12,Arts,3.3,78.3,63.0,100,4,2,8.6,3.4,Yes,Yes,69.6,Good,Pass
+STU0641,16,11,Science,2.7,89.2,65.2,66,4,7,8.5,3.7,Yes,Yes,68.2,Good,Pass
+STU0642,17,12,Commerce,2.0,79.4,85.6,99,8,6,6.0,4.0,Yes,No,54.1,Average,Pass
+STU0643,15,9,Science,0.4,89.9,66.1,87,5,2,4.7,5.4,Yes,No,54.4,Average,Pass
+STU0644,16,10,General,3.2,72.6,60.1,53,2,2,7.1,5.2,Yes,Yes,50.6,Average,Pass
+STU0645,15,11,Science,3.0,67.6,57.5,95,7,0,8.3,3.9,Yes,No,55.5,Average,Pass
+STU0646,17,12,Arts,3.5,81.2,57.7,64,2,7,8.8,2.6,Yes,No,60.7,Average,Pass
+STU0647,15,9,Science,1.1,82.3,45.0,72,10,1,6.3,3.7,Yes,No,58.0,Average,Pass
+STU0648,16,11,Arts,3.6,78.2,54.7,37,5,2,9.0,2.3,Yes,No,60.8,Average,Pass
+STU0649,16,11,Commerce,5.4,95.5,88.5,45,4,3,5.0,3.1,Yes,Yes,62.9,Average,Pass
+STU0650,13,9,General,2.9,72.6,62.9,67,1,1,6.8,8.7,No,Yes,48.1,Needs Improvement,Pass
+STU0651,14,10,Science,2.7,85.4,76.6,49,2,6,6.8,3.9,Yes,No,55.3,Average,Pass
+STU0652,18,12,General,3.2,82.7,28.8,72,10,5,8.4,4.4,Yes,Yes,43.6,Needs Improvement,Pass
+STU0653,17,11,Commerce,5.3,64.9,74.5,35,6,1,8.5,2.1,Yes,No,59.8,Average,Pass
+STU0654,16,10,General,1.5,67.5,63.6,47,10,1,8.2,5.5,Yes,No,65.8,Good,Pass
+STU0655,16,12,General,3.1,82.1,58.8,77,10,0,5.8,5.0,Yes,No,43.6,Needs Improvement,Pass
+STU0656,14,10,General,1.8,100.0,68.7,73,1,7,8.1,5.0,Yes,Yes,60.5,Average,Pass
+STU0657,16,12,Science,2.1,88.4,58.6,99,4,3,7.7,3.9,Yes,No,56.0,Average,Pass
+STU0658,15,10,Science,2.7,63.0,34.1,93,9,5,5.5,5.6,Yes,No,53.3,Average,Pass
+STU0659,16,11,Science,4.5,47.8,79.8,87,5,1,5.1,6.0,Yes,Yes,52.6,Average,Pass
+STU0660,16,10,Science,5.1,90.1,69.6,30,6,1,8.2,4.1,Yes,Yes,51.8,Average,Pass
+STU0661,16,10,Commerce,3.4,80.9,61.3,72,6,4,7.0,3.3,Yes,Yes,50.2,Average,Pass
+STU0662,16,12,General,2.3,94.6,51.5,46,8,1,5.9,5.3,Yes,Yes,62.4,Average,Pass
+STU0663,15,9,General,5.9,72.3,44.0,48,10,4,7.0,1.7,Yes,No,53.2,Average,Pass
+STU0664,13,9,Commerce,2.3,85.9,69.4,44,9,7,7.6,2.1,Yes,No,58.8,Average,Pass
+STU0665,14,10,Arts,2.1,91.3,90.2,62,7,2,7.1,3.4,Yes,Yes,80.5,Excellent,Pass
+STU0666,16,11,General,0.6,77.1,69.0,38,6,4,5.6,0.0,Yes,No,45.3,Needs Improvement,Pass
+STU0667,16,12,General,4.5,77.3,45.3,67,4,7,9.1,5.2,Yes,Yes,62.8,Average,Pass
+STU0668,17,12,Science,4.0,82.3,69.4,41,2,7,8.2,1.6,Yes,Yes,70.6,Good,Pass
+STU0669,15,10,Commerce,5.8,88.0,65.2,65,8,0,6.9,2.6,Yes,Yes,73.3,Good,Pass
+STU0670,14,10,General,1.1,81.8,79.0,74,1,0,6.9,3.1,Yes,No,41.3,Needs Improvement,Pass
+STU0671,14,9,Science,4.6,92.7,75.1,42,7,7,7.6,3.6,Yes,No,63.1,Average,Pass
+STU0672,16,11,Commerce,2.9,76.9,21.2,37,5,7,6.1,2.8,Yes,No,47.2,Needs Improvement,Pass
+STU0673,18,12,General,3.8,67.4,74.2,87,8,2,7.5,3.4,Yes,No,77.5,Good,Pass
+STU0674,15,11,General,0.7,100.0,50.9,82,10,4,5.9,3.4,No,Yes,49.1,Needs Improvement,Pass
+STU0675,15,11,General,4.6,75.3,44.7,48,6,4,7.1,2.6,Yes,No,51.2,Average,Pass
+STU0676,15,10,General,3.8,75.7,63.2,92,6,5,6.0,2.0,Yes,Yes,66.7,Good,Pass
+STU0677,16,12,Science,2.8,81.3,72.2,45,5,6,6.1,5.7,Yes,Yes,64.4,Average,Pass
+STU0678,16,10,Science,3.6,82.7,41.4,95,4,2,8.8,0.0,Yes,No,60.2,Average,Pass
+STU0679,13,9,Commerce,1.8,77.7,76.6,38,1,7,7.3,3.1,Yes,Yes,50.4,Average,Pass
+STU0680,15,10,Commerce,2.1,81.8,77.5,76,1,0,7.4,2.6,Yes,Yes,51.4,Average,Pass
+STU0681,15,9,Commerce,2.2,81.6,66.7,31,8,0,5.2,4.3,Yes,Yes,53.8,Average,Pass
+STU0682,13,9,Arts,0.5,83.9,53.0,44,10,7,6.6,0.6,Yes,Yes,64.9,Average,Pass
+STU0683,13,9,Commerce,3.9,56.1,51.3,58,1,1,7.7,2.5,Yes,No,45.6,Needs Improvement,Pass
+STU0684,16,10,Arts,4.3,100.0,81.4,36,4,7,7.4,3.3,Yes,Yes,68.9,Good,Pass
+STU0685,16,11,Science,1.9,80.4,43.3,62,7,2,5.0,5.6,No,No,37.0,Needs Improvement,Pass
+STU0686,14,10,Science,3.2,88.4,82.0,46,8,2,7.4,4.2,No,No,74.7,Good,Pass
+STU0687,14,10,Science,2.5,66.8,63.5,37,8,0,7.6,1.1,Yes,No,52.7,Average,Pass
+STU0688,18,12,Science,3.2,76.8,64.6,98,7,7,8.5,2.5,Yes,Yes,75.4,Good,Pass
+STU0689,18,12,General,2.0,74.6,40.4,99,1,2,6.5,5.3,Yes,No,45.4,Needs Improvement,Pass
+STU0690,16,11,Commerce,1.7,98.2,63.8,98,3,1,5.0,1.1,Yes,Yes,56.4,Average,Pass
+STU0691,15,10,Science,4.1,75.6,75.2,40,5,3,6.2,3.3,Yes,Yes,49.1,Needs Improvement,Pass
+STU0692,18,12,General,2.7,90.3,46.0,57,1,1,6.1,3.5,Yes,No,30.0,At Risk,Fail
+STU0693,14,10,Commerce,5.3,74.8,73.5,53,4,6,7.9,2.7,Yes,No,75.0,Good,Pass
+STU0694,14,10,Science,2.9,77.0,67.3,53,4,0,4.5,8.9,Yes,No,49.9,Needs Improvement,Pass
+STU0695,18,12,Science,1.6,79.3,56.3,59,10,3,6.8,2.7,Yes,Yes,57.2,Average,Pass
+STU0696,15,11,Science,4.3,96.1,78.8,66,4,3,8.6,4.4,Yes,No,56.5,Average,Pass
+STU0697,17,11,Arts,3.6,61.2,33.0,64,10,0,7.2,2.0,Yes,No,41.7,Needs Improvement,Pass
+STU0698,16,11,Science,3.7,67.5,71.2,50,8,0,8.1,4.6,Yes,No,65.2,Good,Pass
+STU0699,17,11,Science,4.3,60.6,90.3,99,7,4,5.6,5.2,Yes,Yes,82.6,Excellent,Pass
+STU0700,14,10,Science,2.0,70.0,87.6,99,9,3,5.6,2.3,Yes,Yes,61.1,Average,Pass
+STU0701,16,10,Commerce,2.6,73.1,71.8,53,9,1,8.6,3.4,Yes,No,63.0,Average,Pass
+STU0702,14,10,Science,2.6,64.2,61.5,45,3,1,7.3,1.7,Yes,No,49.8,Needs Improvement,Pass
+STU0703,13,9,General,1.2,73.9,56.5,67,5,6,7.3,1.2,Yes,Yes,53.5,Average,Pass
+STU0704,18,12,Science,2.5,59.8,61.5,56,6,5,6.1,5.6,Yes,Yes,68.0,Good,Pass
+STU0705,15,10,Arts,4.5,70.8,74.2,100,10,4,7.3,2.4,Yes,No,66.3,Good,Pass
+STU0706,17,11,Commerce,3.1,95.2,53.9,60,1,6,6.1,0.0,No,No,62.6,Average,Pass
+STU0707,16,12,Commerce,1.1,86.4,77.4,32,5,0,8.4,7.0,Yes,No,53.9,Average,Pass
+STU0708,16,12,Science,0.9,84.1,98.0,38,3,5,9.9,1.9,Yes,No,61.4,Average,Pass
+STU0709,15,10,General,4.9,71.0,65.1,35,3,6,7.7,3.0,Yes,Yes,71.2,Good,Pass
+STU0710,16,10,General,2.7,65.1,45.8,57,8,1,6.6,6.8,Yes,Yes,51.3,Average,Pass
+STU0711,17,12,Science,2.0,69.5,45.8,52,3,4,4.7,3.2,Yes,No,43.8,Needs Improvement,Pass
+STU0712,17,11,Science,2.5,81.5,77.6,90,8,6,5.5,3.2,Yes,No,75.5,Good,Pass
+STU0713,18,12,General,1.0,91.5,65.1,93,10,4,8.8,1.0,Yes,Yes,73.1,Good,Pass
+STU0714,18,12,Commerce,4.6,91.9,79.2,39,8,1,6.2,0.2,No,No,71.3,Good,Pass
+STU0715,17,12,Science,2.3,88.9,58.0,97,2,5,6.8,3.2,Yes,Yes,28.8,At Risk,Fail
+STU0716,15,9,Science,4.5,73.9,78.5,71,2,6,7.9,4.2,Yes,Yes,69.4,Good,Pass
+STU0717,16,11,Arts,2.9,82.3,63.6,51,5,0,8.7,4.1,Yes,No,55.1,Average,Pass
+STU0718,15,9,Arts,4.6,78.5,55.0,58,6,4,7.0,2.5,Yes,Yes,60.2,Average,Pass
+STU0719,16,11,Commerce,3.1,79.8,60.0,61,8,4,6.8,3.5,Yes,Yes,64.3,Average,Pass
+STU0720,17,12,General,3.9,100.0,48.0,42,5,2,7.3,0.0,Yes,No,57.0,Average,Pass
+STU0721,16,11,Commerce,3.7,62.6,95.8,91,2,0,6.6,4.4,Yes,Yes,67.8,Good,Pass
+STU0722,15,10,Science,3.6,79.4,64.6,30,10,0,6.6,3.8,Yes,Yes,55.2,Average,Pass
+STU0723,15,9,Commerce,3.2,95.3,75.7,34,10,6,7.6,7.4,Yes,No,76.7,Good,Pass
+STU0724,18,12,Science,2.5,65.9,57.9,49,7,6,7.4,3.5,No,Yes,60.2,Average,Pass
+STU0725,14,9,Science,5.2,74.9,50.2,40,7,3,9.3,1.6,Yes,No,62.8,Average,Pass
+STU0726,13,9,Science,1.7,76.2,62.5,34,10,7,7.6,3.4,Yes,Yes,62.8,Average,Pass
+STU0727,15,10,Science,2.8,79.5,82.5,57,5,7,8.4,2.8,Yes,Yes,75.1,Good,Pass
+STU0728,13,9,Arts,2.8,64.4,58.2,56,2,5,6.1,4.4,Yes,No,58.0,Average,Pass
+STU0729,14,10,Science,3.3,88.5,52.9,38,7,4,7.7,3.6,No,Yes,54.5,Average,Pass
+STU0730,15,11,Commerce,2.3,89.3,68.3,87,5,7,6.5,1.0,No,No,68.2,Good,Pass
+STU0731,15,10,Arts,3.2,87.6,73.5,92,8,4,7.6,0.2,Yes,No,68.4,Good,Pass
+STU0732,15,9,Arts,2.6,72.4,90.6,81,8,7,7.9,4.0,Yes,No,83.8,Excellent,Pass
+STU0733,14,9,General,0.8,83.0,71.3,67,5,7,7.2,6.3,Yes,Yes,66.5,Good,Pass
+STU0734,15,10,General,2.8,72.1,75.7,97,4,1,9.6,3.7,Yes,Yes,56.8,Average,Pass
+STU0735,13,9,Arts,1.4,78.3,76.8,54,5,5,8.6,5.1,Yes,No,74.9,Good,Pass
+STU0736,17,11,Science,0.6,100.0,48.7,60,7,5,8.4,5.5,Yes,No,36.8,Needs Improvement,Pass
+STU0737,13,9,Commerce,3.0,83.1,51.6,31,7,6,8.0,4.0,Yes,No,60.2,Average,Pass
+STU0738,16,10,Arts,3.4,68.9,49.7,80,6,2,9.0,1.9,Yes,No,49.7,Needs Improvement,Pass
+STU0739,16,10,Science,3.5,84.0,46.0,36,6,6,5.8,3.9,Yes,Yes,69.0,Good,Pass
+STU0740,16,10,Science,3.5,67.1,77.9,77,10,3,8.6,5.9,Yes,Yes,68.5,Good,Pass
+STU0741,13,9,Science,0.4,68.8,70.4,85,3,3,6.2,4.6,Yes,No,43.9,Needs Improvement,Pass
+STU0742,13,9,Commerce,1.1,70.5,67.2,45,2,1,6.6,5.0,Yes,No,43.1,Needs Improvement,Pass
+STU0743,16,12,Commerce,5.3,77.1,27.1,73,8,2,7.8,2.6,Yes,Yes,50.5,Average,Pass
+STU0744,15,9,Science,1.5,92.3,96.8,51,10,7,8.4,3.1,Yes,No,68.2,Good,Pass
+STU0745,15,11,General,3.6,88.4,52.6,58,7,5,6.0,3.3,Yes,No,55.5,Average,Pass
+STU0746,16,10,General,1.9,87.8,96.8,67,5,5,6.7,3.4,Yes,Yes,61.3,Average,Pass
+STU0747,14,10,Science,2.9,69.9,44.3,47,4,7,7.3,5.8,Yes,Yes,54.1,Average,Pass
+STU0748,14,10,General,2.0,76.0,53.8,86,5,2,7.0,0.0,Yes,No,55.4,Average,Pass
+STU0749,16,12,Science,3.5,85.0,33.0,58,1,5,8.1,3.6,Yes,No,41.4,Needs Improvement,Pass
+STU0750,18,12,General,3.0,75.1,71.4,62,6,2,10.0,3.3,Yes,No,47.1,Needs Improvement,Pass
+STU0751,15,10,General,2.2,78.9,49.5,87,3,6,7.6,0.8,Yes,Yes,58.4,Average,Pass
+STU0752,15,10,Science,1.5,86.9,49.9,46,3,3,6.5,4.8,Yes,No,50.2,Average,Pass
+STU0753,15,10,General,3.1,78.2,45.4,62,6,6,5.9,2.1,Yes,No,59.6,Average,Pass
+STU0754,15,10,General,1.3,84.5,77.7,100,10,5,6.9,2.8,Yes,No,69.4,Good,Pass
+STU0755,16,11,General,3.3,99.5,76.7,58,3,6,6.3,7.2,Yes,Yes,75.7,Good,Pass
+STU0756,15,10,General,6.1,80.1,93.2,38,10,7,7.7,5.5,Yes,Yes,85.9,Excellent,Pass
+STU0757,14,10,Commerce,4.5,95.0,55.7,50,6,6,7.7,4.6,Yes,No,82.3,Excellent,Pass
+STU0758,16,12,Science,3.7,88.2,69.3,97,10,2,6.7,4.3,Yes,Yes,90.6,Excellent,Pass
+STU0759,14,9,General,2.7,65.9,46.7,83,4,4,9.2,3.2,Yes,Yes,40.8,Needs Improvement,Pass
+STU0760,14,10,Arts,0.4,69.9,61.0,87,10,3,6.5,7.5,Yes,No,36.0,Needs Improvement,Pass
+STU0761,16,11,Arts,1.1,72.8,58.2,48,7,0,7.1,5.1,Yes,Yes,47.9,Needs Improvement,Pass
+STU0762,13,9,Commerce,4.4,72.6,73.0,89,7,4,7.8,2.0,No,No,68.4,Good,Pass
+STU0763,15,9,Commerce,1.8,81.0,81.3,57,6,3,8.1,0.7,Yes,No,59.2,Average,Pass
+STU0764,13,9,Science,1.9,88.8,80.9,86,5,3,8.5,4.6,Yes,No,67.4,Good,Pass
+STU0765,16,12,Arts,2.6,95.8,53.4,92,6,0,7.6,3.4,Yes,Yes,54.9,Average,Pass
+STU0766,14,9,Science,1.5,85.4,81.0,44,9,4,8.3,0.6,No,No,54.6,Average,Pass
+STU0767,13,9,Arts,1.3,77.1,65.3,96,8,4,6.5,4.4,Yes,No,53.5,Average,Pass
+STU0768,14,9,General,2.7,59.1,61.1,74,1,0,8.1,3.0,Yes,No,46.7,Needs Improvement,Pass
+STU0769,13,9,Commerce,1.7,82.8,55.4,81,7,5,8.1,4.6,Yes,Yes,64.4,Average,Pass
+STU0770,15,11,Commerce,1.9,82.3,57.6,83,9,1,8.7,4.4,Yes,Yes,53.9,Average,Pass
+STU0771,16,10,Science,1.8,84.0,92.1,41,8,1,5.5,2.3,Yes,No,57.1,Average,Pass
+STU0772,17,11,General,3.5,100.0,70.6,82,5,3,6.3,4.8,Yes,Yes,68.5,Good,Pass
+STU0773,15,11,Arts,2.5,95.6,68.6,45,4,3,8.0,2.5,Yes,No,55.5,Average,Pass
+STU0774,18,12,Science,2.6,90.6,62.1,49,7,7,4.5,2.6,Yes,Yes,68.4,Good,Pass
+STU0775,15,9,Science,3.5,71.4,98.0,38,7,0,7.7,2.4,Yes,Yes,57.5,Average,Pass
+STU0776,17,12,Science,2.6,76.4,85.6,42,4,2,8.3,5.8,Yes,No,49.1,Needs Improvement,Pass
+STU0777,16,11,Commerce,2.5,81.0,55.2,99,5,5,6.6,2.9,Yes,No,59.8,Average,Pass
+STU0778,15,9,General,3.4,73.5,61.9,53,4,1,6.8,6.2,Yes,No,54.7,Average,Pass
+STU0779,17,12,Arts,3.6,87.5,62.8,57,1,7,6.1,7.1,No,No,48.5,Needs Improvement,Pass
+STU0780,17,12,Science,2.6,85.9,68.2,64,1,5,6.7,2.0,Yes,No,66.3,Good,Pass
+STU0781,15,10,General,2.9,70.0,55.5,80,1,7,6.7,0.0,Yes,No,69.5,Good,Pass
+STU0782,18,12,Science,1.8,95.2,72.6,70,5,7,6.5,5.6,No,Yes,55.9,Average,Pass
+STU0783,16,10,General,1.7,83.1,87.8,68,6,0,6.5,2.8,Yes,Yes,70.9,Good,Pass
+STU0784,15,11,Science,3.8,63.0,46.3,89,5,3,6.9,1.8,Yes,Yes,37.3,Needs Improvement,Pass
+STU0785,17,12,Arts,3.4,81.4,49.1,65,10,5,6.9,2.3,Yes,No,67.4,Good,Pass
+STU0786,16,10,General,3.4,85.1,58.8,84,3,0,9.1,2.7,Yes,Yes,50.8,Average,Pass
+STU0787,16,12,Science,3.2,92.7,59.4,94,4,3,6.8,6.1,Yes,No,65.6,Good,Pass
+STU0788,16,10,Arts,2.9,78.3,96.0,78,3,5,7.5,3.8,Yes,No,59.1,Average,Pass
+STU0789,18,12,General,3.7,91.1,81.0,32,3,6,6.6,6.1,No,No,59.2,Average,Pass
+STU0790,17,11,Science,4.0,84.1,80.2,48,6,3,6.6,4.5,Yes,No,56.5,Average,Pass
+STU0791,13,9,Science,3.9,67.5,62.0,73,4,6,5.5,2.9,Yes,No,56.5,Average,Pass
+STU0792,15,10,Arts,2.7,66.4,61.7,64,4,5,5.6,2.7,No,No,65.2,Good,Pass
+STU0793,15,10,Science,4.5,94.3,44.2,50,7,0,6.0,4.6,Yes,Yes,53.8,Average,Pass
+STU0794,14,9,Science,3.1,95.2,77.7,53,9,2,7.4,5.1,Yes,No,79.2,Good,Pass
+STU0795,15,9,Commerce,3.6,85.6,73.4,35,3,7,8.3,5.5,Yes,Yes,59.8,Average,Pass
+STU0796,15,10,General,3.2,98.5,85.3,46,2,0,5.4,3.0,Yes,No,68.7,Good,Pass
+STU0797,14,9,Science,3.1,93.6,62.8,85,3,0,6.7,3.9,Yes,Yes,44.6,Needs Improvement,Pass
+STU0798,15,9,Science,1.9,89.5,63.9,30,6,2,5.8,4.7,Yes,Yes,50.1,Average,Pass
+STU0799,17,11,General,3.7,72.0,68.6,89,10,7,6.9,2.7,Yes,Yes,65.3,Good,Pass
+STU0800,17,11,Commerce,6.4,100.0,79.4,54,2,5,8.3,1.2,Yes,No,82.9,Excellent,Pass
+STU0801,16,11,General,2.3,87.9,43.9,87,1,1,6.8,1.9,Yes,No,49.0,Needs Improvement,Pass
+STU0802,16,10,Commerce,2.9,77.8,77.0,48,6,3,7.2,3.0,Yes,Yes,44.8,Needs Improvement,Pass
+STU0803,16,12,General,2.2,74.6,65.7,88,10,7,8.7,4.8,No,Yes,54.2,Average,Pass
+STU0804,16,11,Arts,2.2,84.8,50.1,70,6,1,7.7,6.0,Yes,Yes,44.6,Needs Improvement,Pass
+STU0805,14,9,Science,4.7,63.6,34.7,90,10,4,6.4,0.8,Yes,No,64.4,Average,Pass
+STU0806,13,9,General,2.0,89.7,64.0,34,7,3,7.4,2.3,Yes,No,60.7,Average,Pass
+STU0807,16,11,Commerce,2.2,71.5,87.7,86,1,6,6.4,2.8,Yes,Yes,60.3,Average,Pass
+STU0808,14,9,Science,0.8,86.1,91.1,49,5,6,7.6,5.1,Yes,No,56.6,Average,Pass
+STU0809,16,11,Science,1.9,76.3,71.3,55,8,6,7.7,2.4,Yes,No,65.5,Good,Pass
+STU0810,16,12,Arts,0.7,79.1,95.4,33,6,0,5.8,2.6,Yes,No,45.5,Needs Improvement,Pass
+STU0811,13,9,Science,3.6,73.7,65.4,97,2,3,7.4,0.7,No,No,60.2,Average,Pass
+STU0812,13,9,Science,6.3,80.2,80.3,75,2,5,7.1,4.5,Yes,No,71.8,Good,Pass
+STU0813,17,12,Science,2.3,100.0,59.2,99,7,3,7.7,3.2,Yes,No,58.9,Average,Pass
+STU0814,15,11,Commerce,0.7,97.2,58.3,70,5,5,8.0,2.2,Yes,Yes,59.3,Average,Pass
+STU0815,14,9,Commerce,3.9,85.9,55.8,41,6,5,7.7,3.0,Yes,Yes,60.5,Average,Pass
+STU0816,18,12,Commerce,1.9,81.7,35.1,53,4,2,6.9,5.8,Yes,Yes,48.2,Needs Improvement,Pass
+STU0817,18,12,Science,4.4,91.3,85.3,61,4,0,8.1,1.5,Yes,Yes,55.9,Average,Pass
+STU0818,15,11,Science,2.4,94.4,56.4,40,7,7,6.3,1.8,Yes,Yes,63.8,Average,Pass
+STU0819,17,11,Arts,2.0,72.9,54.0,96,1,6,5.9,6.0,Yes,No,59.1,Average,Pass
+STU0820,14,10,Science,2.6,81.1,48.3,98,5,7,4.0,3.7,Yes,No,58.0,Average,Pass
+STU0821,13,9,Arts,3.7,62.0,62.9,70,4,2,7.1,4.8,Yes,Yes,60.0,Average,Pass
+STU0822,15,11,Science,2.5,94.4,92.5,71,8,2,6.4,4.3,Yes,Yes,66.7,Good,Pass
+STU0823,14,10,Science,2.2,100.0,97.4,79,8,2,7.6,3.4,Yes,No,75.8,Good,Pass
+STU0824,17,11,Science,2.6,82.9,41.1,78,5,0,5.2,2.8,Yes,No,47.5,Needs Improvement,Pass
+STU0825,16,12,Commerce,1.2,58.6,60.7,34,3,1,6.6,5.2,Yes,Yes,34.7,At Risk,Fail
+STU0826,15,9,Commerce,3.3,88.7,50.5,67,3,2,7.7,5.8,No,No,56.5,Average,Pass
+STU0827,16,11,General,0.6,72.1,80.8,85,3,7,6.2,5.7,Yes,Yes,46.2,Needs Improvement,Pass
+STU0828,14,10,Science,2.2,74.7,70.3,87,3,1,7.6,1.1,Yes,Yes,58.7,Average,Pass
+STU0829,17,12,Commerce,3.7,88.9,56.5,72,8,4,6.6,6.1,Yes,No,57.3,Average,Pass
+STU0830,14,10,Commerce,3.2,84.8,67.1,93,1,4,7.2,2.8,Yes,No,55.6,Average,Pass
+STU0831,16,11,Science,3.5,76.6,58.8,71,1,2,7.8,2.0,Yes,Yes,56.1,Average,Pass
+STU0832,16,11,Commerce,2.7,74.9,90.2,57,6,7,8.2,3.2,Yes,No,61.4,Average,Pass
+STU0833,15,10,Science,4.3,83.4,74.2,61,3,0,7.3,5.2,Yes,No,61.9,Average,Pass
+STU0834,15,11,Commerce,4.0,77.5,76.0,78,9,6,6.4,4.6,Yes,Yes,69.8,Good,Pass
+STU0835,17,11,Science,3.4,69.8,26.0,92,8,5,6.7,3.0,Yes,No,47.4,Needs Improvement,Pass
+STU0836,16,11,General,4.0,78.3,65.0,46,8,2,7.8,5.2,Yes,Yes,70.3,Good,Pass
+STU0837,16,12,General,3.7,85.7,97.2,50,5,6,6.2,3.8,Yes,No,70.2,Good,Pass
+STU0838,17,12,Science,2.3,80.0,85.9,76,5,3,7.0,2.4,Yes,No,66.6,Good,Pass
+STU0839,14,10,Arts,1.1,66.5,38.3,84,5,7,6.8,2.1,Yes,Yes,60.7,Average,Pass
+STU0840,17,11,General,3.3,92.9,61.3,58,2,0,7.1,4.3,Yes,Yes,64.5,Average,Pass
+STU0841,15,9,Science,3.5,51.9,48.0,75,6,0,6.2,3.3,Yes,No,52.4,Average,Pass
+STU0842,16,12,General,4.2,77.1,91.7,30,9,4,5.3,0.7,Yes,Yes,66.0,Good,Pass
+STU0843,17,11,Arts,1.6,75.2,69.7,50,3,7,7.7,5.2,Yes,No,44.2,Needs Improvement,Pass
+STU0844,16,10,General,1.7,83.6,54.5,97,1,0,8.2,2.5,Yes,Yes,52.3,Average,Pass
+STU0845,14,9,General,3.4,88.2,66.5,70,6,6,5.4,6.7,Yes,No,69.4,Good,Pass
+STU0846,16,12,Science,2.7,94.4,26.9,91,4,7,7.6,0.7,Yes,No,56.3,Average,Pass
+STU0847,16,10,Commerce,0.4,74.2,49.7,45,8,3,8.3,3.1,Yes,Yes,22.8,At Risk,Fail
+STU0848,17,11,Commerce,3.3,88.5,66.5,50,9,6,7.8,2.1,Yes,No,70.8,Good,Pass
+STU0849,15,9,Science,0.5,84.2,78.7,99,10,6,6.8,1.5,Yes,No,71.6,Good,Pass
+STU0850,18,12,Science,1.6,63.2,36.9,100,4,1,6.3,2.5,Yes,No,41.5,Needs Improvement,Pass
+STU0851,15,9,General,4.5,100.0,60.3,92,10,6,7.3,7.0,Yes,No,77.2,Good,Pass
+STU0852,15,9,Science,5.1,66.2,81.1,52,2,5,7.4,3.8,Yes,No,67.7,Good,Pass
+STU0853,16,12,Commerce,1.3,86.6,44.2,86,4,0,7.3,1.9,Yes,No,41.6,Needs Improvement,Pass
+STU0854,17,12,General,2.4,86.3,69.4,62,3,4,7.0,0.0,Yes,No,66.7,Good,Pass
+STU0855,13,9,Science,2.9,85.0,67.0,89,10,5,6.1,0.1,Yes,No,55.9,Average,Pass
+STU0856,14,10,Commerce,5.0,76.6,91.7,90,7,6,7.6,2.4,Yes,Yes,76.3,Good,Pass
+STU0857,17,11,General,2.2,91.1,62.5,60,4,6,7.7,2.2,No,No,54.7,Average,Pass
+STU0858,18,12,Commerce,2.2,64.8,63.4,51,2,3,7.4,3.1,Yes,No,43.1,Needs Improvement,Pass
+STU0859,15,10,Science,4.7,81.3,78.8,99,8,2,7.3,0.0,No,No,70.2,Good,Pass
+STU0860,17,11,Science,2.3,75.8,46.1,61,7,1,8.9,3.3,No,Yes,59.4,Average,Pass
+STU0861,15,11,General,3.7,74.5,62.7,60,9,0,6.6,5.6,Yes,Yes,67.0,Good,Pass
+STU0862,15,11,Science,1.0,86.7,59.2,77,5,5,8.5,6.7,Yes,Yes,61.3,Average,Pass
+STU0863,18,12,Commerce,2.6,93.9,63.9,96,2,7,6.5,0.0,Yes,No,48.9,Needs Improvement,Pass
+STU0864,16,11,Science,0.7,78.2,78.7,39,4,0,8.3,1.9,Yes,No,40.2,Needs Improvement,Pass
+STU0865,14,9,Commerce,1.5,90.6,74.3,99,7,5,8.4,1.8,Yes,Yes,67.3,Good,Pass
+STU0866,17,12,General,3.8,82.5,54.8,59,3,4,6.9,3.8,Yes,Yes,56.2,Average,Pass
+STU0867,16,12,Commerce,2.7,72.2,68.1,31,1,1,8.9,1.1,Yes,No,46.2,Needs Improvement,Pass
+STU0868,18,12,General,2.4,79.2,88.4,51,9,1,7.7,6.9,Yes,No,75.5,Good,Pass
+STU0869,15,9,Science,1.9,78.7,53.5,62,6,2,6.3,3.6,Yes,No,50.7,Average,Pass
+STU0870,15,9,Commerce,2.5,74.3,68.2,78,4,5,6.8,3.3,Yes,Yes,63.3,Average,Pass
+STU0871,16,11,General,3.2,86.7,63.1,70,6,2,8.3,6.7,Yes,Yes,66.9,Good,Pass
+STU0872,14,9,Commerce,4.0,84.6,65.1,39,8,6,8.1,3.5,Yes,Yes,65.2,Good,Pass
+STU0873,18,12,Science,0.2,64.5,41.5,64,1,2,6.1,4.3,Yes,Yes,57.8,Average,Pass
+STU0874,15,10,General,1.8,63.8,87.2,46,5,0,7.1,2.0,Yes,No,46.7,Needs Improvement,Pass
+STU0875,16,11,Commerce,3.0,86.7,54.4,49,3,0,7.4,0.8,Yes,Yes,47.0,Needs Improvement,Pass
+STU0876,16,12,Commerce,2.7,73.0,81.4,80,1,3,6.7,2.3,Yes,Yes,52.3,Average,Pass
+STU0877,15,10,General,3.3,85.3,56.7,87,1,3,9.6,7.9,Yes,Yes,68.8,Good,Pass
+STU0878,15,10,Science,3.1,90.6,56.6,41,5,5,7.4,4.8,Yes,Yes,63.3,Average,Pass
+STU0879,16,11,Science,2.4,68.0,84.2,72,6,3,7.1,4.0,Yes,Yes,57.6,Average,Pass
+STU0880,15,11,Science,2.1,66.5,80.9,59,6,1,8.4,1.5,Yes,Yes,52.0,Average,Pass
+STU0881,14,10,Commerce,2.5,100.0,69.1,53,8,1,6.8,5.3,Yes,Yes,70.0,Good,Pass
+STU0882,17,11,Science,4.2,85.9,77.4,80,5,4,8.2,0.8,No,No,68.0,Good,Pass
+STU0883,17,12,Arts,1.9,77.4,61.7,47,6,2,5.5,0.4,Yes,No,61.4,Average,Pass
+STU0884,15,10,Science,2.7,71.7,65.9,84,9,5,6.7,2.4,No,No,59.1,Average,Pass
+STU0885,14,9,Arts,3.0,76.4,56.1,58,7,7,8.2,7.4,Yes,Yes,63.7,Average,Pass
+STU0886,15,10,Science,4.8,68.9,79.6,36,10,2,8.8,7.3,Yes,No,66.6,Good,Pass
+STU0887,16,10,Science,2.4,91.7,55.6,86,3,4,6.4,2.6,No,No,48.5,Needs Improvement,Pass
+STU0888,13,9,Science,4.0,73.5,88.3,90,8,6,6.3,2.2,Yes,No,70.3,Good,Pass
+STU0889,15,9,Arts,4.3,94.0,61.3,69,7,1,7.8,0.2,Yes,Yes,54.6,Average,Pass
+STU0890,15,11,Commerce,2.7,77.6,66.3,81,6,4,6.6,3.7,Yes,No,62.4,Average,Pass
+STU0891,15,10,Science,2.5,70.5,77.4,40,1,2,6.9,3.8,Yes,No,57.2,Average,Pass
+STU0892,17,12,General,2.4,77.3,66.4,54,6,5,8.1,5.1,Yes,No,64.8,Average,Pass
+STU0893,16,10,Commerce,2.5,53.1,61.5,54,9,5,6.7,5.3,Yes,No,59.3,Average,Pass
+STU0894,13,9,Science,3.9,80.7,65.5,84,7,1,5.2,3.1,Yes,No,58.3,Average,Pass
+STU0895,17,12,General,3.1,80.1,79.4,54,1,1,5.9,4.6,Yes,No,65.7,Good,Pass
+STU0896,16,12,Science,3.1,91.1,56.1,81,3,0,7.2,2.1,Yes,Yes,61.8,Average,Pass
+STU0897,14,10,Science,1.4,61.3,64.1,51,6,0,5.3,4.6,Yes,Yes,57.5,Average,Pass
+STU0898,15,9,Commerce,1.6,94.8,66.2,72,9,0,6.9,2.5,Yes,No,67.5,Good,Pass
+STU0899,15,9,Science,5.5,91.0,79.0,44,5,5,5.8,4.4,Yes,Yes,67.5,Good,Pass
+STU0900,16,11,Science,2.6,95.8,64.5,69,9,7,8.8,4.3,No,Yes,68.1,Good,Pass
+STU0901,15,10,Arts,1.8,81.4,93.1,35,8,3,9.4,3.6,Yes,Yes,70.3,Good,Pass
+STU0902,15,10,Science,4.6,93.2,63.7,82,3,7,6.1,5.1,Yes,Yes,57.4,Average,Pass
+STU0903,13,9,General,3.2,65.8,62.4,32,2,5,7.5,0.4,Yes,Yes,45.5,Needs Improvement,Pass
+STU0904,15,10,General,3.5,89.8,63.4,100,10,6,6.2,1.4,Yes,No,58.3,Average,Pass
+STU0905,16,12,Arts,2.6,73.5,46.3,89,6,5,6.9,3.0,Yes,Yes,55.2,Average,Pass
+STU0906,17,11,Arts,2.4,63.8,50.4,71,9,1,9.0,0.6,Yes,No,50.5,Average,Pass
+STU0907,15,10,Arts,2.6,69.6,58.0,94,10,4,6.7,2.7,No,Yes,48.3,Needs Improvement,Pass
+STU0908,13,9,General,1.1,82.1,83.0,87,5,4,6.9,2.8,No,No,59.3,Average,Pass
+STU0909,15,10,Science,2.7,72.9,65.5,40,1,5,6.3,6.1,Yes,No,50.1,Average,Pass
+STU0910,16,10,Science,3.2,86.1,58.7,82,10,6,8.3,3.8,Yes,No,73.9,Good,Pass
+STU0911,16,12,Commerce,5.1,62.1,84.4,56,6,0,4.0,5.6,Yes,Yes,76.0,Good,Pass
+STU0912,18,12,Commerce,2.9,58.6,89.3,90,2,5,6.8,4.1,Yes,Yes,66.6,Good,Pass
+STU0913,17,12,Science,0.2,97.1,84.8,91,6,6,7.2,2.4,Yes,No,58.4,Average,Pass
+STU0914,17,12,Arts,2.7,91.9,53.2,97,1,0,6.5,3.8,Yes,No,55.8,Average,Pass
+STU0915,18,12,Science,6.2,70.5,58.6,62,3,3,8.1,5.0,Yes,Yes,61.7,Average,Pass
+STU0916,17,12,General,3.9,82.0,93.2,43,4,7,8.4,5.9,Yes,No,66.4,Good,Pass
+STU0917,13,9,Science,1.8,93.2,69.6,38,5,0,5.8,3.2,Yes,No,44.6,Needs Improvement,Pass
+STU0918,15,9,Science,3.5,86.6,62.0,41,6,1,9.3,0.2,Yes,Yes,55.2,Average,Pass
+STU0919,14,10,Science,1.9,83.6,76.8,100,9,6,5.8,0.1,Yes,No,65.0,Good,Pass
+STU0920,16,11,Science,1.1,94.0,81.1,71,4,1,8.5,2.8,Yes,Yes,65.0,Good,Pass
+STU0921,15,9,Science,2.4,74.0,57.4,54,8,5,7.3,0.0,Yes,Yes,61.9,Average,Pass
+STU0922,17,12,Science,2.9,82.3,69.3,61,10,7,6.7,7.1,Yes,No,77.6,Good,Pass
+STU0923,17,11,Science,0.5,81.8,79.9,42,8,3,6.8,4.7,Yes,No,59.9,Average,Pass
+STU0924,16,11,Science,1.4,79.0,48.6,70,3,3,7.2,2.2,Yes,No,50.8,Average,Pass
+STU0925,13,9,Science,2.8,77.7,66.2,60,7,3,7.4,1.3,Yes,No,55.8,Average,Pass
+STU0926,14,10,Commerce,2.3,82.8,49.3,86,3,2,6.3,5.6,Yes,No,41.8,Needs Improvement,Pass
+STU0927,14,9,Science,3.3,82.4,51.2,31,5,3,7.0,1.3,Yes,No,47.3,Needs Improvement,Pass
+STU0928,16,12,Science,1.3,70.5,57.6,96,7,4,6.4,1.5,Yes,No,49.2,Needs Improvement,Pass
+STU0929,16,11,Science,3.7,90.8,73.2,34,3,7,6.0,2.0,Yes,Yes,43.4,Needs Improvement,Pass
+STU0930,16,11,Science,1.3,71.3,61.2,59,1,7,6.4,3.7,No,No,40.5,Needs Improvement,Pass
+STU0931,16,10,Science,4.9,79.6,56.3,54,9,6,6.1,4.7,Yes,No,74.8,Good,Pass
+STU0932,14,10,General,0.7,78.8,66.8,80,8,0,6.8,5.9,Yes,No,54.4,Average,Pass
+STU0933,16,10,General,1.4,85.9,48.8,76,2,2,7.6,5.6,No,Yes,43.7,Needs Improvement,Pass
+STU0934,17,12,General,3.3,58.7,72.4,43,4,6,7.3,3.5,Yes,Yes,61.4,Average,Pass
+STU0935,17,12,Commerce,4.9,91.8,83.0,64,3,4,9.2,5.5,Yes,No,53.4,Average,Pass
+STU0936,14,9,Commerce,3.2,74.6,64.8,67,10,2,5.0,2.2,Yes,No,60.5,Average,Pass
+STU0937,16,12,Science,3.5,95.4,63.0,62,10,2,7.7,0.0,Yes,Yes,74.3,Good,Pass
+STU0938,15,9,General,2.8,76.7,71.6,31,7,0,7.2,2.2,Yes,No,53.0,Average,Pass
+STU0939,16,12,General,1.5,81.5,35.6,42,5,2,8.0,1.9,Yes,No,30.3,At Risk,Fail
+STU0940,13,9,General,2.2,100.0,74.1,65,1,3,7.9,2.2,Yes,No,54.7,Average,Pass
+STU0941,16,10,General,1.3,78.9,98.0,48,3,3,7.0,1.6,Yes,Yes,70.0,Good,Pass
+STU0942,17,12,Commerce,1.2,95.6,64.2,68,1,4,7.4,2.6,Yes,No,54.8,Average,Pass
+STU0943,15,9,General,3.3,82.4,64.2,41,8,2,6.5,4.7,Yes,Yes,47.1,Needs Improvement,Pass
+STU0944,15,10,General,1.4,86.6,77.2,82,1,1,7.8,6.9,Yes,Yes,72.7,Good,Pass
+STU0945,14,10,Science,3.2,82.8,90.7,43,7,7,5.3,0.0,Yes,No,57.9,Average,Pass
+STU0946,14,10,General,1.2,91.3,80.6,76,10,3,8.0,0.9,No,Yes,61.7,Average,Pass
+STU0947,16,11,Science,3.2,74.5,33.7,89,4,2,7.2,1.9,Yes,Yes,42.6,Needs Improvement,Pass
+STU0948,16,12,General,2.2,71.2,74.5,55,7,5,6.7,5.0,Yes,Yes,51.8,Average,Pass
+STU0949,18,12,General,4.6,75.0,98.0,39,9,4,7.0,3.1,Yes,Yes,68.7,Good,Pass
+STU0950,14,10,Science,3.2,83.1,75.3,30,5,4,7.0,2.1,Yes,No,63.4,Average,Pass
+STU0951,17,11,Arts,4.3,79.6,48.7,55,5,1,8.5,4.9,Yes,Yes,64.6,Average,Pass
+STU0952,14,10,Science,1.9,89.8,70.2,38,3,5,10.0,5.4,Yes,No,53.5,Average,Pass
+STU0953,14,10,General,2.9,96.4,46.8,92,5,1,8.4,3.5,Yes,No,47.6,Needs Improvement,Pass
+STU0954,13,9,General,1.6,71.3,84.5,99,9,6,6.6,1.9,Yes,Yes,71.2,Good,Pass
+STU0955,16,12,Arts,2.3,73.9,51.7,99,7,3,7.8,4.0,Yes,No,59.3,Average,Pass
+STU0956,17,12,General,2.5,66.2,67.1,95,3,3,7.9,3.0,Yes,Yes,59.4,Average,Pass
+STU0957,16,12,Science,1.9,100.0,53.1,71,6,3,6.3,3.0,No,Yes,55.9,Average,Pass
+STU0958,16,11,Science,1.3,85.4,57.8,53,8,3,5.9,2.5,Yes,Yes,52.7,Average,Pass
+STU0959,15,10,Commerce,1.0,87.3,88.3,61,1,5,7.1,5.3,No,Yes,57.5,Average,Pass
+STU0960,15,11,Science,0.2,67.3,67.6,48,8,3,8.0,4.0,Yes,Yes,50.6,Average,Pass
+STU0961,15,11,Commerce,1.5,82.0,57.6,89,3,1,5.6,5.6,No,Yes,56.2,Average,Pass
+STU0962,14,10,Science,3.6,87.6,48.8,60,3,4,6.5,6.2,Yes,No,69.5,Good,Pass
+STU0963,13,9,Commerce,0.8,79.2,37.9,57,5,2,7.8,4.4,Yes,No,44.1,Needs Improvement,Pass
+STU0964,13,9,Commerce,1.1,93.8,47.2,78,6,0,7.2,2.5,Yes,No,48.6,Needs Improvement,Pass
+STU0965,16,12,General,5.0,100.0,67.7,56,10,6,8.6,5.6,No,No,71.1,Good,Pass
+STU0966,15,10,Science,2.0,71.6,80.7,55,3,2,5.8,4.4,Yes,No,48.2,Needs Improvement,Pass
+STU0967,16,12,General,3.2,70.8,57.6,46,3,4,9.6,8.7,Yes,Yes,59.7,Average,Pass
+STU0968,13,9,Commerce,3.6,72.3,89.6,34,4,1,5.7,4.1,Yes,No,60.9,Average,Pass
+STU0969,16,11,Science,3.6,99.7,55.2,32,9,2,5.2,4.9,Yes,Yes,54.1,Average,Pass
+STU0970,14,9,Commerce,0.9,93.5,62.4,58,10,3,7.1,4.1,Yes,No,62.6,Average,Pass
+STU0971,14,10,Commerce,2.5,80.5,49.8,100,5,1,6.1,3.3,Yes,No,52.2,Average,Pass
+STU0972,13,9,Science,0.8,82.4,80.9,48,7,7,7.2,3.0,Yes,Yes,54.2,Average,Pass
+STU0973,14,9,Commerce,5.9,73.0,97.5,75,10,2,7.1,4.1,Yes,No,77.8,Good,Pass
+STU0974,16,12,Science,0.8,91.8,39.6,53,9,4,7.0,4.5,Yes,No,50.5,Average,Pass
+STU0975,15,10,Science,1.5,77.8,60.8,51,7,4,6.4,5.8,Yes,No,59.2,Average,Pass
+STU0976,17,11,Commerce,1.5,79.1,85.0,41,6,3,7.6,4.1,Yes,Yes,65.1,Good,Pass
+STU0977,15,10,Commerce,0.9,88.7,44.3,70,10,4,6.9,2.6,Yes,No,51.6,Average,Pass
+STU0978,14,10,General,4.5,79.9,74.5,76,3,4,8.3,2.8,Yes,No,60.7,Average,Pass
+STU0979,17,11,Science,5.8,79.4,84.3,54,4,0,7.0,0.9,Yes,Yes,66.3,Good,Pass
+STU0980,13,9,General,2.2,82.1,67.2,67,8,5,6.2,6.8,Yes,No,61.3,Average,Pass
+STU0981,16,12,General,1.1,90.7,74.3,63,1,0,5.5,2.4,No,Yes,52.5,Average,Pass
+STU0982,16,12,General,0.2,100.0,92.4,49,6,3,7.0,5.4,Yes,No,61.2,Average,Pass
+STU0983,17,11,General,2.5,88.4,95.2,79,9,2,5.9,4.1,No,Yes,66.0,Good,Pass
+STU0984,16,10,Science,2.4,90.8,65.1,69,2,3,5.9,4.1,No,Yes,60.9,Average,Pass
+STU0985,14,9,Commerce,2.0,79.8,58.0,34,9,0,7.7,3.3,Yes,Yes,47.0,Needs Improvement,Pass
+STU0986,17,12,Science,3.1,74.2,52.2,64,5,5,5.4,1.9,Yes,No,72.3,Good,Pass
+STU0987,15,10,General,3.3,89.2,80.7,57,9,3,8.6,1.6,Yes,No,72.4,Good,Pass
+STU0988,14,9,Commerce,3.2,83.9,45.4,86,7,0,7.4,7.0,Yes,Yes,45.5,Needs Improvement,Pass
+STU0989,15,10,Science,2.4,66.4,62.2,51,2,0,7.2,3.7,Yes,Yes,49.6,Needs Improvement,Pass
+STU0990,18,12,General,1.4,78.4,67.5,97,8,4,6.2,5.8,Yes,No,63.9,Average,Pass
+STU0991,17,11,Science,3.6,81.1,58.5,73,1,5,8.0,6.3,Yes,Yes,55.0,Average,Pass
+STU0992,16,12,Commerce,2.8,76.4,70.2,39,3,4,7.2,2.7,Yes,Yes,45.0,Needs Improvement,Pass
+STU0993,17,12,Arts,3.9,98.3,98.0,58,9,5,6.5,4.3,Yes,No,66.0,Good,Pass
+STU0994,15,9,Science,3.8,87.3,64.2,92,9,6,7.4,3.6,Yes,Yes,73.2,Good,Pass
+STU0995,17,12,Commerce,1.0,97.1,59.5,48,1,6,5.5,1.2,Yes,No,37.2,Needs Improvement,Pass
+STU0996,14,10,General,1.0,84.9,81.2,80,4,7,5.6,3.1,Yes,Yes,50.8,Average,Pass
+STU0997,17,11,Science,1.9,82.9,69.6,85,1,7,6.1,4.7,Yes,No,61.1,Average,Pass
+STU0998,14,9,Commerce,1.5,71.7,87.6,79,3,6,7.5,2.5,Yes,No,59.4,Average,Pass
+STU0999,17,12,Science,3.7,82.1,68.5,36,10,3,7.2,2.9,Yes,Yes,57.4,Average,Pass
+STU1000,15,10,Arts,3.2,82.1,62.3,56,2,4,8.2,3.2,No,No,49.8,Needs Improvement,Pass
+STU1001,13,9,Science,4.2,67.0,39.2,54,7,4,6.3,7.7,Yes,No,39.9,Needs Improvement,Pass
+STU1002,15,10,General,3.3,76.1,41.7,54,9,1,7.8,0.0,Yes,No,55.9,Average,Pass
+STU1003,14,9,General,3.1,78.4,38.5,92,9,5,7.1,4.5,Yes,Yes,52.0,Average,Pass
+STU1004,15,9,Science,4.3,86.5,71.7,30,4,4,6.3,3.0,Yes,No,55.3,Average,Pass
+STU1005,15,11,Science,3.4,87.1,45.6,68,7,4,7.6,2.2,Yes,No,59.3,Average,Pass
+STU1006,14,10,Commerce,2.9,75.6,84.8,99,5,6,7.1,2.9,Yes,Yes,66.6,Good,Pass
+STU1007,17,12,Arts,4.7,87.2,66.5,92,2,5,6.6,4.8,Yes,Yes,59.6,Average,Pass
+STU1008,16,10,Commerce,2.9,80.0,62.3,73,3,7,7.2,4.9,Yes,Yes,44.9,Needs Improvement,Pass
+STU1009,16,11,Science,2.4,50.4,53.3,100,8,7,7.1,3.9,Yes,No,59.8,Average,Pass
+STU1010,15,10,Science,1.8,76.7,75.3,58,7,6,7.0,5.7,Yes,Yes,61.4,Average,Pass
+STU1011,17,11,General,3.7,93.9,53.9,73,6,2,6.8,6.0,Yes,Yes,54.7,Average,Pass
+STU1012,16,11,Commerce,4.3,63.5,51.2,68,8,1,5.9,5.1,Yes,No,45.8,Needs Improvement,Pass
+STU1013,14,10,General,2.7,83.2,83.8,33,7,2,7.3,2.4,Yes,Yes,61.4,Average,Pass
+STU1014,18,12,Commerce,4.4,99.4,71.3,32,4,5,6.4,4.5,Yes,Yes,67.0,Good,Pass
+STU1015,15,10,General,0.3,73.6,62.5,93,3,6,6.2,4.5,Yes,No,52.3,Average,Pass
+STU1016,13,9,Science,2.7,82.0,75.6,42,10,7,7.0,1.9,Yes,Yes,78.6,Good,Pass
+STU1017,16,11,Science,2.7,67.7,66.1,55,10,5,7.9,0.4,Yes,No,66.0,Good,Pass
+STU1018,18,12,General,1.9,99.9,71.7,74,1,5,7.4,0.0,Yes,Yes,59.8,Average,Pass
+STU1019,14,9,General,5.8,81.1,53.7,70,8,7,6.7,3.6,No,No,70.1,Good,Pass
+STU1020,15,10,Science,2.7,82.5,97.1,66,2,5,6.6,4.1,Yes,No,64.6,Average,Pass
+STU1021,17,12,Science,2.3,96.9,57.3,99,9,1,7.8,1.1,Yes,Yes,62.2,Average,Pass
+STU1022,17,11,Commerce,2.8,89.3,89.3,85,6,4,4.8,5.6,Yes,Yes,76.6,Good,Pass
+STU1023,18,12,Commerce,0.3,72.4,63.2,96,7,2,8.0,3.8,Yes,No,45.9,Needs Improvement,Pass
+STU1024,15,11,Science,1.9,74.9,78.1,76,8,5,5.3,6.2,Yes,Yes,61.8,Average,Pass
+STU1025,16,11,General,4.0,87.4,77.0,99,7,5,5.8,4.2,Yes,Yes,78.9,Good,Pass
+STU1026,15,10,Science,2.0,75.1,83.2,72,3,2,6.7,1.4,No,No,57.3,Average,Pass
+STU1027,16,12,Arts,1.8,58.7,53.4,68,9,2,9.4,4.4,Yes,No,49.0,Needs Improvement,Pass
+STU1028,16,10,Science,4.4,81.4,82.1,87,6,0,8.9,4.8,Yes,No,53.0,Average,Pass
+STU1029,15,11,Science,4.5,65.7,93.7,91,6,2,7.9,2.4,Yes,Yes,53.6,Average,Pass
+STU1030,15,10,Arts,3.4,99.8,62.1,34,4,6,7.6,0.6,Yes,Yes,76.9,Good,Pass
+STU1031,15,11,Science,2.2,83.9,66.5,94,1,5,5.3,3.7,Yes,No,58.0,Average,Pass
+STU1032,15,11,Arts,2.5,72.0,58.1,79,6,7,7.4,1.5,Yes,Yes,56.0,Average,Pass
+STU1033,17,11,Science,1.8,74.3,60.8,93,4,7,6.7,5.7,Yes,Yes,60.6,Average,Pass
+STU1034,16,12,General,1.6,61.2,91.7,80,7,6,6.4,2.7,Yes,Yes,57.7,Average,Pass
+STU1035,14,10,Arts,1.5,69.9,50.9,95,4,1,7.4,6.9,No,Yes,44.5,Needs Improvement,Pass
+STU1036,17,11,General,2.0,93.2,51.9,49,10,2,6.7,0.0,Yes,No,47.5,Needs Improvement,Pass
+STU1037,16,10,Science,1.5,100.0,90.2,43,7,0,8.1,3.8,No,Yes,49.0,Needs Improvement,Pass
+STU1038,14,10,Science,0.8,90.0,75.4,43,5,0,5.3,6.4,Yes,No,33.3,At Risk,Fail
+STU1039,14,10,Science,3.1,81.0,97.8,47,8,1,7.3,1.7,Yes,Yes,55.0,Average,Pass
+STU1040,15,9,Commerce,3.1,77.2,59.2,45,7,2,6.3,3.2,Yes,Yes,62.7,Average,Pass
+STU1041,15,9,Science,4.9,71.5,67.9,61,7,0,6.8,2.7,Yes,Yes,53.5,Average,Pass
+STU1042,17,11,Science,2.0,100.0,56.1,44,6,6,7.5,2.1,Yes,No,60.8,Average,Pass
+STU1043,16,11,Science,3.2,79.9,68.1,41,10,4,6.1,4.0,Yes,No,67.1,Good,Pass
+STU1044,15,11,Science,3.2,100.0,39.4,67,4,5,7.4,0.9,Yes,No,55.1,Average,Pass
+STU1045,15,9,Commerce,2.5,97.3,76.3,86,5,5,7.0,3.3,Yes,Yes,63.7,Average,Pass
+STU1046,14,10,Science,3.7,62.9,70.9,39,3,7,6.5,4.5,Yes,Yes,59.6,Average,Pass
+STU1047,13,9,Science,3.8,74.7,65.1,66,6,1,6.7,3.1,Yes,No,53.8,Average,Pass
+STU1048,18,12,Arts,3.2,74.6,60.1,76,10,2,7.0,1.5,Yes,Yes,69.9,Good,Pass
+STU1049,17,12,Commerce,2.5,81.1,52.6,80,7,2,6.4,5.6,Yes,No,67.4,Good,Pass
+STU1050,14,10,Science,2.4,81.3,76.9,37,3,4,7.2,5.0,No,Yes,65.9,Good,Pass
+STU1051,15,11,Commerce,1.1,100.0,48.4,82,10,4,6.9,1.4,Yes,Yes,42.1,Needs Improvement,Pass
+STU1052,14,9,General,1.8,70.2,73.7,31,8,6,6.6,0.9,Yes,No,54.0,Average,Pass
+STU1053,14,10,Science,2.0,84.5,97.1,46,5,4,8.8,1.6,Yes,Yes,66.1,Good,Pass
+STU1054,15,9,Commerce,1.4,88.8,88.3,52,2,1,7.6,4.6,No,No,56.8,Average,Pass
+STU1055,15,10,General,3.3,82.0,43.4,90,5,4,6.8,4.1,Yes,No,41.7,Needs Improvement,Pass
+STU1056,16,11,Commerce,4.3,83.2,57.9,43,9,7,7.3,5.1,Yes,No,49.8,Needs Improvement,Pass
+STU1057,17,12,General,1.7,70.5,72.3,85,6,4,6.2,2.8,No,No,65.1,Good,Pass
+STU1058,14,9,General,3.2,83.2,64.9,100,2,4,6.8,1.7,Yes,Yes,56.8,Average,Pass
+STU1059,16,11,Science,1.5,87.6,45.0,98,2,1,6.9,5.3,No,No,33.8,At Risk,Fail
+STU1060,17,11,Commerce,2.4,85.6,71.8,51,10,0,6.0,2.4,Yes,Yes,50.5,Average,Pass
+STU1061,17,12,Arts,1.9,88.3,65.8,36,5,1,7.6,3.9,Yes,No,54.4,Average,Pass
+STU1062,16,11,General,3.6,97.5,94.7,45,7,0,6.7,0.4,Yes,Yes,61.3,Average,Pass
+STU1063,15,10,Commerce,2.0,92.3,62.2,84,4,3,6.8,2.4,No,No,55.9,Average,Pass
+STU1064,15,11,Science,4.1,82.8,83.5,43,1,7,6.6,5.5,No,No,53.4,Average,Pass
+STU1065,16,10,Commerce,2.5,69.1,47.0,75,5,3,10.0,2.1,Yes,No,39.4,Needs Improvement,Pass
+STU1066,17,12,Science,2.0,75.4,50.6,56,7,5,6.5,5.1,Yes,No,62.3,Average,Pass
+STU1067,16,10,General,1.2,79.6,76.8,84,4,6,5.1,0.0,Yes,No,61.5,Average,Pass
+STU1068,17,11,Commerce,3.1,84.8,82.3,73,7,6,5.6,2.4,Yes,No,63.9,Average,Pass
+STU1069,15,9,Arts,3.9,76.7,51.6,71,5,5,8.0,3.2,Yes,No,54.0,Average,Pass
+STU1070,16,10,General,3.1,71.7,66.4,85,4,6,8.5,7.0,Yes,Yes,72.7,Good,Pass
+STU1071,18,12,Arts,5.6,68.9,45.3,97,3,2,6.5,1.2,Yes,No,61.1,Average,Pass
+STU1072,16,11,Arts,4.6,63.8,63.3,55,3,3,8.5,4.8,Yes,Yes,66.5,Good,Pass
+STU1073,16,10,General,2.4,79.4,78.6,67,3,3,7.9,5.6,No,No,51.3,Average,Pass
+STU1074,16,12,General,2.4,65.8,59.5,74,8,6,7.0,2.1,Yes,No,58.3,Average,Pass
+STU1075,18,12,General,3.4,71.0,62.3,88,4,3,6.9,2.8,Yes,Yes,61.6,Average,Pass
+STU1076,14,10,Science,1.8,77.7,49.1,64,8,7,7.4,3.8,Yes,No,51.1,Average,Pass
+STU1077,17,11,Commerce,4.3,67.3,56.3,56,4,1,8.1,0.5,Yes,No,53.2,Average,Pass
+STU1078,14,10,Science,3.3,86.2,92.4,90,4,1,7.6,2.6,Yes,No,61.4,Average,Pass
+STU1079,16,11,General,3.1,90.1,67.1,97,10,5,6.5,6.1,Yes,No,69.2,Good,Pass
+STU1080,14,10,Arts,3.7,76.0,51.0,70,9,6,7.0,4.5,Yes,No,50.1,Average,Pass
+STU1081,14,10,Commerce,5.0,77.2,61.3,37,5,5,9.2,3.2,Yes,No,65.5,Good,Pass
+STU1082,18,12,Science,3.0,87.9,42.0,50,3,2,7.5,3.7,No,Yes,50.0,Average,Pass
+STU1083,18,12,Science,2.7,74.1,50.8,62,8,0,8.1,4.7,Yes,Yes,51.2,Average,Pass
+STU1084,16,12,Arts,4.7,73.4,86.4,79,1,2,7.7,5.0,Yes,No,66.5,Good,Pass
+STU1085,16,12,Science,4.0,95.2,63.9,77,5,3,7.5,2.4,Yes,Yes,61.2,Average,Pass
+STU1086,17,11,Science,2.4,91.7,94.4,88,6,3,7.3,6.6,Yes,Yes,63.4,Average,Pass
+STU1087,18,12,General,2.8,88.6,64.6,32,7,7,8.1,6.1,Yes,Yes,65.3,Good,Pass
+STU1088,16,12,General,3.0,92.2,65.5,63,2,6,7.9,4.9,Yes,Yes,64.9,Average,Pass
+STU1089,15,10,Science,3.3,60.2,75.6,79,1,6,7.5,1.8,No,No,53.5,Average,Pass
+STU1090,14,10,Science,1.1,96.9,25.9,100,3,0,6.5,1.5,Yes,Yes,39.7,Needs Improvement,Pass
+STU1091,16,10,General,0.9,86.3,69.1,40,2,1,7.6,2.8,Yes,Yes,48.1,Needs Improvement,Pass
+STU1092,16,11,Arts,1.7,93.1,65.3,92,6,3,7.1,3.6,Yes,No,54.3,Average,Pass
+STU1093,14,10,Arts,1.6,86.3,88.3,30,10,4,6.9,0.0,Yes,No,74.3,Good,Pass
+STU1094,14,10,Science,2.0,82.5,80.5,43,3,5,9.9,4.5,Yes,Yes,62.9,Average,Pass
+STU1095,16,11,Science,3.6,79.0,49.0,90,5,2,5.7,6.1,Yes,No,53.5,Average,Pass
+STU1096,16,10,Science,2.6,86.0,84.6,85,3,0,8.2,4.7,Yes,Yes,54.4,Average,Pass
+STU1097,13,9,Arts,3.0,78.6,62.1,99,1,2,6.3,2.1,Yes,No,60.1,Average,Pass
+STU1098,18,12,Science,1.3,91.5,52.4,72,8,6,7.3,1.9,Yes,Yes,53.7,Average,Pass
+STU1099,17,12,Science,2.2,64.5,69.0,73,3,7,9.8,4.1,Yes,Yes,55.1,Average,Pass
+STU1100,15,9,Arts,3.5,76.0,63.0,67,6,7,6.2,3.2,Yes,Yes,68.2,Good,Pass
+STU1101,15,9,General,3.5,100.0,89.1,66,7,4,6.5,4.4,No,No,69.9,Good,Pass
+STU1102,14,10,General,1.9,75.1,71.1,66,9,0,7.2,4.7,Yes,Yes,38.1,Needs Improvement,Pass
+STU1103,16,12,Commerce,3.0,79.4,69.1,50,2,7,6.4,5.7,Yes,No,55.7,Average,Pass
+STU1104,18,12,Commerce,5.5,72.3,79.5,90,6,1,8.1,1.2,No,No,66.9,Good,Pass
+STU1105,13,9,Commerce,2.8,85.7,82.4,55,10,2,6.7,3.9,Yes,Yes,62.3,Average,Pass
+STU1106,16,12,Science,1.9,73.9,77.8,73,5,7,7.9,2.8,Yes,No,63.0,Average,Pass
+STU1107,14,9,Commerce,2.6,80.0,87.3,77,1,4,5.9,3.3,Yes,Yes,47.9,Needs Improvement,Pass
+STU1108,16,10,Commerce,2.9,91.3,75.1,68,3,1,5.4,5.2,Yes,Yes,36.4,Needs Improvement,Pass
+STU1109,18,12,Commerce,2.6,74.3,68.5,73,8,4,7.0,5.4,Yes,Yes,53.5,Average,Pass
+STU1110,14,9,General,2.8,90.7,84.6,33,8,0,5.6,6.3,Yes,Yes,61.8,Average,Pass
+STU1111,13,9,General,1.0,91.0,64.6,52,4,2,8.7,4.4,Yes,Yes,28.8,At Risk,Fail
+STU1112,15,10,Science,1.6,93.6,66.5,61,2,7,5.7,3.3,Yes,No,49.3,Needs Improvement,Pass
+STU1113,17,11,Commerce,2.6,83.5,91.8,57,3,2,6.2,3.0,Yes,No,45.5,Needs Improvement,Pass
+STU1114,16,12,Science,2.6,100.0,90.3,94,3,7,7.6,0.0,No,No,67.1,Good,Pass
+STU1115,17,12,Science,2.1,93.6,65.9,93,8,4,6.6,6.2,Yes,No,75.9,Good,Pass
+STU1116,13,9,Science,2.6,85.6,59.2,80,9,5,5.7,2.9,Yes,No,58.6,Average,Pass
+STU1117,13,9,Science,2.9,72.4,87.9,55,1,5,9.2,4.5,Yes,Yes,61.6,Average,Pass
+STU1118,16,12,General,3.9,80.9,78.0,33,8,4,6.2,4.9,Yes,No,68.3,Good,Pass
+STU1119,16,10,Commerce,2.7,97.7,70.7,83,8,0,7.0,1.0,Yes,No,61.6,Average,Pass
+STU1120,18,12,General,3.3,100.0,61.2,92,7,7,7.0,1.7,Yes,Yes,66.7,Good,Pass
+STU1121,15,11,Science,2.1,98.3,71.0,64,9,3,7.9,6.6,Yes,No,68.4,Good,Pass
+STU1122,15,9,Science,3.5,90.6,65.7,88,1,5,7.7,4.1,No,No,62.1,Average,Pass
+STU1123,17,12,Commerce,3.3,68.2,56.0,96,7,4,6.4,2.3,Yes,No,60.5,Average,Pass
+STU1124,15,9,Science,3.9,87.4,67.9,68,2,5,6.9,3.2,No,No,57.4,Average,Pass
+STU1125,16,10,Science,3.7,68.3,70.0,44,9,2,7.0,5.7,Yes,Yes,56.9,Average,Pass
+STU1126,15,11,General,3.5,65.6,60.4,31,5,6,7.9,5.4,Yes,No,61.7,Average,Pass
+STU1127,17,11,Science,2.7,84.6,79.6,83,1,1,6.0,0.6,No,Yes,54.2,Average,Pass
+STU1128,16,11,Science,3.1,87.8,85.3,69,8,5,9.2,6.8,No,Yes,77.4,Good,Pass
+STU1129,15,11,Commerce,4.1,91.9,80.5,40,8,4,6.4,5.4,Yes,No,57.4,Average,Pass
+STU1130,16,12,Commerce,2.0,87.5,61.9,33,5,4,7.2,3.2,Yes,Yes,65.1,Good,Pass
+STU1131,18,12,Commerce,2.0,87.8,77.3,98,4,0,6.0,1.1,No,No,59.4,Average,Pass
+STU1132,16,11,Science,3.0,71.2,67.2,52,1,3,5.9,5.6,Yes,No,43.6,Needs Improvement,Pass
+STU1133,14,9,General,3.3,80.8,47.5,53,10,0,6.3,4.5,Yes,No,55.9,Average,Pass
+STU1134,15,11,Science,1.8,65.4,76.1,74,2,4,6.2,0.6,Yes,No,49.5,Needs Improvement,Pass
+STU1135,18,12,Commerce,2.7,60.0,68.2,55,9,5,6.8,3.0,Yes,No,58.4,Average,Pass
+STU1136,14,10,Arts,2.7,90.1,98.0,94,6,4,6.2,9.8,Yes,No,64.7,Average,Pass
+STU1137,14,10,General,0.2,73.7,87.9,78,7,6,7.9,3.5,Yes,No,60.3,Average,Pass
+STU1138,15,10,Science,2.5,91.6,76.7,55,7,2,6.4,2.0,Yes,No,66.9,Good,Pass
+STU1139,15,9,Commerce,2.6,94.2,69.7,48,9,2,6.3,1.5,Yes,No,63.4,Average,Pass
+STU1140,15,11,Science,2.6,75.2,68.5,91,1,3,6.8,7.0,Yes,Yes,47.4,Needs Improvement,Pass
+STU1141,14,10,Science,4.6,88.5,50.9,72,10,1,8.2,5.2,Yes,Yes,54.3,Average,Pass
+STU1142,17,12,Science,1.3,74.7,39.9,95,1,6,7.4,6.3,Yes,Yes,50.6,Average,Pass
+STU1143,16,12,Arts,1.8,61.7,52.9,54,10,6,7.1,4.0,Yes,No,56.2,Average,Pass
+STU1144,17,12,Science,0.2,83.4,65.3,31,3,3,5.8,6.0,Yes,Yes,41.2,Needs Improvement,Pass
+STU1145,14,10,Arts,2.2,76.8,34.4,93,9,6,6.1,1.8,No,No,63.9,Average,Pass
+STU1146,14,10,Science,2.3,77.2,57.8,46,1,0,5.9,3.8,Yes,No,50.7,Average,Pass
+STU1147,15,11,General,2.2,100.0,62.3,90,5,1,8.5,4.1,Yes,No,53.2,Average,Pass
+STU1148,18,12,General,4.2,65.2,62.8,80,6,2,7.7,6.3,Yes,No,52.6,Average,Pass
+STU1149,16,10,Science,3.9,86.2,56.1,46,10,3,6.3,4.1,Yes,No,57.1,Average,Pass
+STU1150,17,12,Science,2.9,71.1,60.9,83,2,1,6.6,2.2,Yes,No,49.2,Needs Improvement,Pass
+STU1151,14,9,Science,2.3,92.0,91.9,35,1,4,6.4,3.6,Yes,No,68.2,Good,Pass
+STU1152,18,12,General,4.1,85.3,75.9,57,7,6,6.3,0.1,Yes,Yes,75.6,Good,Pass
+STU1153,13,9,Science,2.8,86.2,57.6,55,1,3,7.7,0.0,Yes,No,52.7,Average,Pass
+STU1154,14,9,Commerce,1.8,71.6,65.0,76,8,3,6.9,5.2,Yes,Yes,62.1,Average,Pass
+STU1155,17,11,Commerce,0.7,73.6,65.6,67,1,0,9.3,2.8,Yes,Yes,54.4,Average,Pass
+STU1156,15,9,General,2.2,92.2,54.5,73,10,2,8.5,3.0,Yes,Yes,60.2,Average,Pass
+STU1157,13,9,Commerce,3.7,100.0,54.5,63,6,6,8.5,5.2,Yes,No,65.1,Good,Pass
+STU1158,15,9,Commerce,5.6,87.3,81.2,82,10,6,7.9,6.3,Yes,No,80.6,Excellent,Pass
+STU1159,15,10,General,2.9,72.1,59.7,41,2,0,6.8,4.6,Yes,Yes,51.8,Average,Pass
+STU1160,18,12,Science,1.8,85.7,49.6,81,3,0,7.8,7.4,Yes,No,41.4,Needs Improvement,Pass
+STU1161,13,9,General,1.3,100.0,65.4,33,5,6,6.9,4.5,Yes,Yes,51.4,Average,Pass
+STU1162,16,11,Science,3.5,83.1,67.8,36,1,1,8.8,4.1,Yes,Yes,52.3,Average,Pass
+STU1163,18,12,Commerce,0.6,98.1,36.4,81,2,4,7.6,4.0,Yes,Yes,42.1,Needs Improvement,Pass
+STU1164,13,9,General,3.5,73.9,65.4,41,4,6,7.5,0.9,Yes,Yes,48.5,Needs Improvement,Pass
+STU1165,15,9,Arts,3.8,81.5,79.0,84,8,6,7.3,5.4,Yes,No,74.0,Good,Pass
+STU1166,16,12,Arts,3.3,88.8,72.8,39,8,4,8.9,0.0,Yes,Yes,67.8,Good,Pass
+STU1167,18,12,Science,2.5,86.4,98.0,40,1,3,5.8,2.3,Yes,Yes,51.0,Average,Pass
+STU1168,16,11,Commerce,3.5,73.6,84.8,96,1,6,9.0,3.5,Yes,Yes,65.8,Good,Pass
+STU1169,16,12,Science,3.0,73.1,87.7,42,7,5,7.0,1.9,Yes,No,62.3,Average,Pass
+STU1170,13,9,Commerce,1.8,92.9,98.0,94,4,6,5.8,2.6,No,No,67.5,Good,Pass
+STU1171,16,10,Commerce,5.1,95.1,77.4,54,8,4,6.4,7.2,No,No,57.9,Average,Pass
+STU1172,15,11,Science,2.4,98.6,68.4,86,3,7,5.5,5.7,Yes,No,50.8,Average,Pass
+STU1173,15,10,Science,3.8,100.0,80.6,96,4,6,7.9,2.1,Yes,No,74.9,Good,Pass
+STU1174,16,12,Science,0.2,83.5,57.6,38,3,0,6.2,2.6,Yes,Yes,31.6,At Risk,Fail
+STU1175,17,11,Science,4.4,78.6,67.6,53,3,2,7.4,0.9,Yes,Yes,57.8,Average,Pass
+STU1176,17,12,Science,4.6,96.9,56.3,70,8,6,8.3,4.9,No,No,61.9,Average,Pass
+STU1177,16,10,General,2.8,89.8,72.0,91,5,0,6.5,3.0,Yes,Yes,59.2,Average,Pass
+STU1178,14,10,Arts,3.5,71.2,56.2,43,7,5,6.9,0.0,Yes,No,58.4,Average,Pass
+STU1179,13,9,Science,3.5,70.6,55.7,43,1,2,5.9,3.7,Yes,No,59.6,Average,Pass
+STU1180,14,9,Arts,2.0,87.4,72.2,56,6,1,6.8,4.4,Yes,Yes,44.6,Needs Improvement,Pass
+STU1181,17,12,General,3.5,80.0,63.9,44,5,4,9.8,5.4,No,No,62.8,Average,Pass
+STU1182,15,9,Science,1.8,81.7,37.1,48,10,7,8.0,3.4,Yes,Yes,35.8,Needs Improvement,Pass
+STU1183,15,9,Science,2.0,93.8,44.2,39,5,7,6.9,2.8,Yes,Yes,63.9,Average,Pass
+STU1184,15,9,Science,4.2,90.3,48.8,88,2,3,6.6,7.5,Yes,No,39.8,Needs Improvement,Pass
+STU1185,13,9,Science,4.0,96.6,52.8,86,7,0,7.2,3.5,Yes,No,77.0,Good,Pass
+STU1186,16,12,General,1.9,60.8,72.2,40,2,7,7.3,4.9,Yes,Yes,51.2,Average,Pass
+STU1187,16,10,General,1.9,84.8,69.3,68,10,7,6.8,2.4,Yes,Yes,74.7,Good,Pass
+STU1188,17,12,Science,2.0,89.6,82.0,75,4,4,7.7,4.9,Yes,Yes,71.0,Good,Pass
+STU1189,15,9,Arts,3.7,65.2,77.3,74,8,5,6.2,0.6,Yes,Yes,62.9,Average,Pass
+STU1190,16,11,Science,1.6,74.8,82.1,99,7,4,6.2,2.6,Yes,Yes,61.0,Average,Pass
+STU1191,14,10,Commerce,3.2,72.8,75.1,75,5,0,7.6,1.1,Yes,Yes,53.3,Average,Pass
+STU1192,15,10,General,3.7,82.2,69.1,78,6,1,6.0,2.3,Yes,No,65.3,Good,Pass
+STU1193,18,12,Science,2.7,99.9,82.5,32,2,1,7.9,6.0,Yes,No,53.3,Average,Pass
+STU1194,17,12,Science,4.1,100.0,79.8,35,1,7,7.2,2.3,Yes,No,58.3,Average,Pass
+STU1195,16,12,Commerce,2.4,73.0,71.6,73,8,0,5.4,4.9,Yes,No,59.0,Average,Pass
+STU1196,13,9,General,2.5,87.8,85.1,94,10,4,7.3,6.5,Yes,No,61.9,Average,Pass
+STU1197,16,10,Science,1.6,88.1,30.8,58,9,2,5.5,3.4,Yes,No,43.2,Needs Improvement,Pass
+STU1198,17,11,Science,4.1,86.3,61.6,75,4,0,7.9,5.5,No,No,55.6,Average,Pass
+STU1199,16,10,Science,1.8,86.4,61.4,44,4,7,7.0,4.6,Yes,No,49.7,Needs Improvement,Pass
+STU1200,15,11,Commerce,3.2,85.3,83.3,62,4,0,9.1,3.7,Yes,No,56.8,Average,Pass
